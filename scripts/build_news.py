@@ -51,6 +51,7 @@ main > .wrap.news-article{max-width:64rem}
 .line-card{border:1px solid rgb(127 127 127 / .35);background:rgb(127 127 127 / .08);border-radius:16px;padding:1.1rem 1.2rem}
 .line-card .logos{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.2rem;background:#fff;border-radius:10px;padding:.7rem 1rem;margin-bottom:.9rem;min-height:5rem}
 .line-card .logos img{max-height:3.4rem;max-width:13rem;width:auto;height:auto;display:block}
+.line-card.group{grid-column:1/-1}
 .line-card h3{margin:0 0 .5rem}
 .line-card h3 a{text-decoration:none}
 .line-card p:last-child{margin-bottom:0}
@@ -128,7 +129,8 @@ for style, bold, text in paras:
         slugs = [LINES[text]] if text in LINES else GROUP_SLUGS[text]
         logos = ''.join(logo_html(s) for s in slugs)
         title = (f'<a href="/cruise-lines/{LINES[text]}/">{html.escape(text)}</a>' if text in LINES else GROUP[text])
-        body.append(f'<div class="line-card">' + (f'<div class="logos">{logos}</div>' if logos else '') + f'<h3>{title}</h3>')
+        cls = 'line-card' if text in LINES else 'line-card group'
+        body.append(f'<div class="{cls}">' + (f'<div class="logos">{logos}</div>' if logos else '') + f'<h3>{title}</h3>')
         in_card = True
     elif text.startswith('Out There Together is free on iPhone and Android'):
         t = text.replace('[Link: download the app]', '').strip()
@@ -139,6 +141,17 @@ for style, bold, text in paras:
 if in_list:
     body.append('</ul>')
 close_cards()
+
+# The shared card (several lines in one) goes last and spans the full width, so single-line cards pair up.
+g = next((i for i, b in enumerate(body) if b.startswith('<div class="line-card group">')), None)
+if g is not None:
+    end = next(i for i in range(g + 1, len(body)) if body[i] == '</div>')
+    card = body[g:end + 1]
+    del body[g:end + 1]
+    last = max(i for i, b in enumerate(body) if b.startswith('<div class="line-card'))
+    close_grid = next(i for i in range(last + 1, len(body)) if body[i] == '</div>')
+    close_grid = next(i for i in range(close_grid + 1, len(body)) if body[i] == '</div>')  # after the last card's own close
+    body[close_grid:close_grid] = card
 assert not any('[' in b and 'Link' in b for b in body)
 
 art_url = f'https://outtheretogether.com/news/{SLUG}/'
