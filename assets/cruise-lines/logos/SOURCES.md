@@ -14,4 +14,4 @@ Used on news articles to label each line. Downloaded from Wikimedia Commons on 3
 | p-and-o-cruises.png | Supplied by David, 30 November 2026 (white margins trimmed) |
 | cunard.png | Supplied by David, 30 November 2026 (white margins trimmed) |
 
-Not held: Carnival.
+| carnival-cruise-line.png | Supplied by David, 30 November 2026 (white margins trimmed) |
