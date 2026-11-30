@@ -69,6 +69,13 @@ main > .wrap.news-article{max-width:64rem}
 .posts li.featured .thumb{flex:0 0 55%;aspect-ratio:auto;min-height:20rem}
 .posts li.featured .text{padding:1.6rem 1.8rem;align-self:center}
 .posts li.featured h2{font-size:clamp(1.5rem,2.6vw,2.1rem)}
+.line-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(20rem,1fr));gap:1.2rem;margin:1.4rem 0 1.8rem}
+.line-card{border:1px solid rgb(127 127 127 / .35);background:rgb(127 127 127 / .08);border-radius:16px;padding:1.1rem 1.2rem}
+.line-card .logos{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.2rem;background:#fff;border-radius:10px;padding:.7rem 1rem;margin-bottom:.9rem;min-height:5rem}
+.line-card .logos img{max-height:3.4rem;max-width:13rem;width:auto;height:auto;display:block}
+.line-card h3{margin:0 0 .5rem}
+.line-card h3 a{text-decoration:none}
+.line-card p:last-child{margin-bottom:0}
 @media (max-width:48rem){.posts li.featured{flex-direction:column}.posts li.featured .thumb{flex:none;aspect-ratio:16/9;min-height:0}}
 .tag{font-family:var(--mono);font-size:.78rem;text-transform:uppercase;letter-spacing:.05em}
 .hero{margin:0 0 1.8rem}.hero img{width:100%;height:auto;border-radius:6px;display:block}.hero figcaption{font-size:.85rem;color:var(--muted);margin-top:.4rem}
@@ -130,20 +137,29 @@ fbq('track', 'PageView');
 <p>Go to the first one even if you are not sure. The people you meet there are the ones you will nod to at breakfast, find in the theatre queue and share a taxi with in port. And if there are multiple meet-up events, expect them to get busier as the cruise goes on as word gets out.</p>
 <h2>Cruise line by cruise line</h2>
 <p>What we know about each line. Programmes change from ship to ship and sailing to sailing, so treat this as a guide and check your own daily programme.</p>
-<h3><a href="/cruise-lines/virgin-voyages/">Virgin Voyages</a></h3>
+<div class="line-cards">
+<div class="line-card"><div class="logos"><img src="/assets/cruise-lines/logos/virgin-voyages.svg" alt="Virgin Voyages logo" loading="lazy" decoding="async"></div><h3><a href="/cruise-lines/virgin-voyages/">Virgin Voyages</a></h3>
 <p>Virgin has made LGBTQ+ meetups a fixed part of its programme across the fleet since early 2026. The first is usually on day two, early evening, and further meetups follow every few days. Some are hosted by Virgin's entertainment team. Virgin also runs Pride programming all year on selected sailings, including drag shows and Pride parties, and hosts outside charters such as Atlantis.</p>
-<h3><a href="/cruise-lines/p-and-o-cruises/">P&amp;O Cruises</a></h3>
+</div>
+<div class="line-card"><h3><a href="/cruise-lines/p-and-o-cruises/">P&amp;O Cruises</a></h3>
 <p>P&amp;O lists LGBTQ+ meetups among the get-togethers in its daily programme, Horizon, alongside meetups for solo travellers and veterans. Some are hosted and some are not, and you do not need to book.</p>
-<h3><a href="/cruise-lines/cunard/">Cunard</a></h3>
+</div>
+<div class="line-card"><h3><a href="/cruise-lines/cunard/">Cunard</a></h3>
 <p>Cunard says it holds LGBTQ+ get-togethers on every voyage, usually in the afternoon in one of the ship's bars. Look for them in the daily programme.</p>
-<h3><a href="/cruise-lines/norwegian-cruise-line/">Norwegian Cruise Line</a></h3>
+</div>
+<div class="line-card"><div class="logos"><img src="/assets/cruise-lines/logos/norwegian-cruise-line.svg" alt="Norwegian Cruise Line logo" loading="lazy" decoding="async"></div><h3><a href="/cruise-lines/norwegian-cruise-line/">Norwegian Cruise Line</a></h3>
 <p>Passengers report an unhosted LGBTQ+ meet and greet in the Freestyle Daily, usually in a bar or lounge. Some sailings have one, some have several, and some passengers have found none, so ask at Guest Services if it is missing.</p>
-<h3><a href="/cruise-lines/princess-cruises/">Princess Cruises</a>, <a href="/cruise-lines/carnival-cruise-line/">Carnival</a> and <a href="/cruise-lines/royal-caribbean/">Royal Caribbean</a></h3>
+</div>
+<div class="line-card"><div class="logos"><img src="/assets/cruise-lines/logos/princess-cruises.svg" alt="Princess Cruises logo" loading="lazy" decoding="async"><img src="/assets/cruise-lines/logos/royal-caribbean.svg" alt="Royal Caribbean logo" loading="lazy" decoding="async"></div><h3><a href="/cruise-lines/princess-cruises/">Princess Cruises</a>, <a href="/cruise-lines/carnival-cruise-line/">Carnival</a> and <a href="/cruise-lines/royal-caribbean/">Royal Caribbean</a></h3>
 <p>All three have long listed an LGBTQ+ get-together in their daily programmes (Princess Patter, Fun Times and Cruise Compass), often once a sailing, and once under the Friends of Dorothy name. It is not guaranteed on every sailing, so check the programme early in the cruise.</p>
-<h3><a href="/cruise-lines/msc-cruises/">MSC Cruises</a></h3>
+</div>
+<div class="line-card"><h3><a href="/cruise-lines/msc-cruises/">MSC Cruises</a></h3>
 <p>Passengers report an LGBTQ+ meetup in the daily programme, but how often varies: some have found one every day, others only on the first or second sea day.</p>
-<h3><a href="/cruise-lines/celebrity-cruises/">Celebrity Cruises</a></h3>
+</div>
+<div class="line-card"><div class="logos"><img src="/assets/cruise-lines/logos/celebrity-cruises.svg" alt="Celebrity Cruises logo" loading="lazy" decoding="async"></div><h3><a href="/cruise-lines/celebrity-cruises/">Celebrity Cruises</a></h3>
 <p>Celebrity is often recommended by LGBTQ+ cruisers. In January 2018 it held the first legal same-sex wedding at sea on a major cruise line, on Celebrity Equinox. Check the daily programme on board to see when and where the meet-up will take place.</p>
+</div>
+</div>
 <h2>If there is no meetup</h2>
 <p>Some sailings simply do not have one, or it falls on a port day when everyone is ashore. Ask at Guest Services whether one is planned. Or pick a bar and a time, tell the people you have met, and start your own.</p>
 <h2>Find each other before you sail</h2>

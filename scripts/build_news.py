@@ -3,6 +3,7 @@
 Usage: python scripts/build_news.py . "<path to the approved article .docx>"
 The article text is read from the Word file, between the "The article" heading and the "Sources" heading.
 Add new stories to POSTS (newest first, each with a photo); the newest shows as the large featured card.
+Cruise line cards show logos from assets/cruise-lines/logos/<slug>.svg or .png when present (sources in SOURCES.md there).
 """
 import html, json, os, re, sys
 import docx
@@ -46,6 +47,13 @@ main > .wrap.news-article{max-width:64rem}
 .posts li.featured .thumb{flex:0 0 55%;aspect-ratio:auto;min-height:20rem}
 .posts li.featured .text{padding:1.6rem 1.8rem;align-self:center}
 .posts li.featured h2{font-size:clamp(1.5rem,2.6vw,2.1rem)}
+.line-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(20rem,1fr));gap:1.2rem;margin:1.4rem 0 1.8rem}
+.line-card{border:1px solid rgb(127 127 127 / .35);background:rgb(127 127 127 / .08);border-radius:16px;padding:1.1rem 1.2rem}
+.line-card .logos{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.2rem;background:#fff;border-radius:10px;padding:.7rem 1rem;margin-bottom:.9rem;min-height:5rem}
+.line-card .logos img{max-height:3.4rem;max-width:13rem;width:auto;height:auto;display:block}
+.line-card h3{margin:0 0 .5rem}
+.line-card h3 a{text-decoration:none}
+.line-card p:last-child{margin-bottom:0}
 @media (max-width:48rem){.posts li.featured{flex-direction:column}.posts li.featured .thumb{flex:none;aspect-ratio:16/9;min-height:0}}
 .tag{font-family:var(--mono);font-size:.78rem;text-transform:uppercase;letter-spacing:.05em}
 .hero{margin:0 0 1.8rem}.hero img{width:100%;height:auto;border-radius:6px;display:block}.hero figcaption{font-size:.85rem;color:var(--muted);margin-top:.4rem}
@@ -80,7 +88,29 @@ def fix(t):
     t = t.replace('the crowd onboard', 'the crowd on board')
     return html.escape(t, quote=False)
 
-body, in_list = [], False
+LOGO_DIR = os.path.join(site, 'assets', 'cruise-lines', 'logos')
+GROUP_SLUGS = {'Princess Cruises, Carnival and Royal Caribbean': ['princess-cruises', 'carnival-cruise-line', 'royal-caribbean']}
+LINE_NAMES = {'princess-cruises': 'Princess Cruises', 'carnival-cruise-line': 'Carnival', 'royal-caribbean': 'Royal Caribbean'}
+LINE_NAMES.update({v: k for k, v in LINES.items()})
+
+def logo_html(slug):
+    for ext in ('svg', 'png'):
+        if os.path.exists(os.path.join(LOGO_DIR, f'{slug}.{ext}')):
+            return (f'<img src="/assets/cruise-lines/logos/{slug}.{ext}" alt="{html.escape(LINE_NAMES[slug])} logo" '
+                    f'loading="lazy" decoding="async">')
+    return ''
+
+body, in_list, in_cards, in_card = [], False, False, False
+def close_card():
+    global in_card
+    if in_card:
+        body.append('</div>'); in_card = False
+def close_cards():
+    global in_cards
+    close_card()
+    if in_cards:
+        body.append('</div>'); in_cards = False
+
 for style, bold, text in paras:
     if style == 'List Bullet':
         if not in_list:
@@ -89,12 +119,17 @@ for style, bold, text in paras:
     if in_list:
         body.append('</ul>'); in_list = False
     if style.startswith('Heading'):
+        close_cards()
         body.append(f'<h2>{fix(text)}</h2>')
     elif bold:
-        if text in LINES:
-            body.append(f'<h3><a href="/cruise-lines/{LINES[text]}/">{html.escape(text)}</a></h3>')
-        else:
-            body.append(f'<h3>{GROUP[text]}</h3>')
+        close_card()
+        if not in_cards:
+            body.append('<div class="line-cards">'); in_cards = True
+        slugs = [LINES[text]] if text in LINES else GROUP_SLUGS[text]
+        logos = ''.join(logo_html(s) for s in slugs)
+        title = (f'<a href="/cruise-lines/{LINES[text]}/">{html.escape(text)}</a>' if text in LINES else GROUP[text])
+        body.append(f'<div class="line-card">' + (f'<div class="logos">{logos}</div>' if logos else '') + f'<h3>{title}</h3>')
+        in_card = True
     elif text.startswith('Out There Together is free on iPhone and Android'):
         t = text.replace('[Link: download the app]', '').strip()
         body.append(f'<div class="cta"><p>{fix(t)}</p><p><a href="{IOS}">Download on the App Store</a> &middot; '
@@ -103,6 +138,7 @@ for style, bold, text in paras:
         body.append(f'<p>{fix(text)}</p>')
 if in_list:
     body.append('</ul>')
+close_cards()
 assert not any('[' in b and 'Link' in b for b in body)
 
 art_url = f'https://outtheretogether.com/news/{SLUG}/'
