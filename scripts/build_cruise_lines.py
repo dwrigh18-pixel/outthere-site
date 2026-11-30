@@ -42,7 +42,7 @@ WEB_APP = "https://app.outtheretogether.com/sign-in"
 CSS_VERSION = "20261125-2"
 
 # Pages that exist outside this script. Kept here so the sitemap is whole.
-STATIC_PAGES = ["", "affiliate-disclosure/", "child-safety/", "terms/", "privacy/", "cookies/", "press/"]
+STATIC_PAGES = ["", "affiliate-disclosure/", "child-safety/", "terms/", "privacy/", "cookies/", "press/", "news/", "news/lgbtq-meetups-at-sea/"]
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December"]
@@ -394,7 +394,7 @@ def shell(*, root: str, title: str, description: str, path: str, body: str,
         <a class="brand-link" href="{root}" aria-label="Out There Together home"><img class="brand-logo" src="{root}assets/brand/logo-full-180.png" alt="Out There Together" width="509" height="180" loading="lazy"></a>
         <p>The LGBTQ+ cruise social app.</p>
       </div>
-      <nav aria-label="Footer navigation"><a href="{WEB_APP}">Sign in</a><a href="{lines_href}">Cruise lines</a><a href="{root}privacy/">Privacy</a><a href="{root}terms/">Terms</a><a href="{root}cookies/">Cookies</a><a href="{root}affiliate-disclosure/">Affiliate disclosure</a><a href="{root}press/">Press</a><a href="{root}delete-account/">Delete your account</a><a href="mailto:hello@outtheretogether.com">Contact</a></nav>
+      <nav aria-label="Footer navigation"><a href="{WEB_APP}">Sign in</a><a href="{lines_href}">Cruise lines</a><a href="{root}privacy/">Privacy</a><a href="{root}terms/">Terms</a><a href="{root}cookies/">Cookies</a><a href="{root}affiliate-disclosure/">Affiliate disclosure</a><a href="{root}news/">News</a><a href="{root}press/">Press</a><a href="{root}delete-account/">Delete your account</a><a href="mailto:hello@outtheretogether.com">Contact</a></nav>
     </div>
     <div class="footer-bottom"><span>© 2026 Out There Together. Operated by Blockbeam Ltd.</span><span>A social app, not a travel agent.</span></div>
   </footer>
