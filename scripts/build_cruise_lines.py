@@ -360,6 +360,8 @@ def shell(*, root: str, title: str, description: str, path: str, body: str,
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{root}assets/homepage.css?v=20261125-3">
   <link rel="stylesheet" href="{root}assets/cruise-lines.css?v={CSS_VERSION}">
+<script type="text/plain" data-cookie-category="marketing" data-cookie-vendor="google-analytics" src="/assets/analytics.js?v=20261204-1"></script>
+<script src="/assets/cookie-consent.js?v=20261204-2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
