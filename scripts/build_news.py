@@ -191,6 +191,15 @@ if article_docx:
 
 # ---------------------------------------------------------------- articles kept as HTML fragments
 FRAGMENT_POSTS = [
+    {'slug': 'out-there-together-featured-in-qx-magazine', 'date_iso': '2026-12-09', 'date_txt': '9 December 2026', 'crumb': 'Featured in QX Magazine',
+     'kind': 'In the press',
+     'title': 'Out There Together featured in QX Magazine',
+     'seo_title': 'Out There Together featured in QX Magazine | Out There Together',
+     'desc': 'QX Magazine has featured Out There Together, the cruise holiday app for LGBTQ+ people. What the article covers, with a link to the full story.',
+     'summary': 'QX Magazine tells the story behind the app and how it helps LGBTQ+ cruisers see who else is sailing. Read what it covers and find the full story.',
+     'img': '/assets/news/david-and-husband-venice.jpg', 'img_w': 1600, 'img_h': 900, 'figure_cls': 'hero',
+     'alt': 'David, founder of Out There Together, and his husband on the Grand Canal in Venice',
+     'caption': 'David (left) and his husband in Venice, on an excursion from their cruise ship.'},
     {'slug': 'gay-cruises-uk-europe-2027', 'date_iso': '2026-12-04', 'date_txt': '4 December 2026', 'crumb': 'LGBTQ+ cruises from the UK and Europe in 2027',
      'title': 'LGBTQ+ cruises from the UK and Europe in 2027: charters, ship sailings and getting there',
      'seo_title': 'LGBTQ+ and gay cruises from the UK and Europe in 2027 | Out There Together',
@@ -215,7 +224,7 @@ def build_fragment(post):
                 {'@type': 'ListItem', 'position': 2, 'name': 'News', 'item': 'https://outtheretogether.com/news/'},
                 {'@type': 'ListItem', 'position': 3, 'name': post['crumb'], 'item': url}]},
         ]}
-    figure = ('<figure class="hero portrait"><img src="' + post['img'] + '" alt="' + html.escape(post['alt']) + '" width="' + str(post['img_w']) +
+    figure = ('<figure class="' + post.get('figure_cls', 'hero portrait') + '"><img src="' + post['img'] + '" alt="' + html.escape(post['alt']) + '" width="' + str(post['img_w']) +
               '" height="' + str(post['img_h']) + '"><figcaption>' + html.escape(post['caption']) + '</figcaption></figure>')
     page = (head(post['seo_title'], post['desc'], url, data) +
         '<main><div class="wrap news-article">\n<p class="crumbs"><a href="/news/">News</a></p>\n'
@@ -230,7 +239,7 @@ for post in FRAGMENT_POSTS:
 
 # ---------------------------------------------------------------- news index
 # Newest first. Every post needs a photo; the newest is shown as the large featured card.
-POSTS = [{'url': f"/news/{p['slug']}/", 'kind': 'Guide', 'date': p['date_txt'], 'title': p['title'], 'summary': p['summary'],
+POSTS = [{'url': f"/news/{p['slug']}/", 'kind': p.get('kind', 'Guide'), 'date': p['date_txt'], 'title': p['title'], 'summary': p['summary'],
           'img': p['img'], 'alt': p['alt']} for p in FRAGMENT_POSTS] + [
     {'url': f'/news/{SLUG}/', 'kind': 'Guide', 'date': DATE_TXT, 'title': TITLE, 'summary': SUMMARY,
      'img': '/assets/news/david-port-cruise.jpg', 'alt': 'David, founder of Out There Together, in port with a P&O cruise ship behind him'},
