@@ -65,6 +65,12 @@ main > .wrap.news-article{max-width:64rem}
 .hero.portrait{max-width:22rem}
 .posts .thumb img{object-position:50% 25%}
 .hero{margin:0 0 1.8rem}.hero img{width:100%;height:auto;border-radius:6px;display:block}.hero figcaption{font-size:.85rem;color:var(--muted);margin-top:.4rem}
+.table-scroll{overflow-x:auto;margin:1.2rem 0 1.8rem}
+.compare{border-collapse:collapse;width:100%;min-width:34rem;font-size:.95rem}
+.compare th,.compare td{border:1px solid rgb(127 127 127 / .35);padding:.6rem .75rem;text-align:left;vertical-align:top}
+.compare thead th{background:rgb(127 127 127 / .12)}
+.compare tbody th{font-weight:600;width:28%}
+@media (max-width:40rem){.compare{min-width:0;font-size:.82rem}.compare th,.compare td{padding:.45rem .4rem}.compare tbody th{width:24%}}
 .cta{border:1px solid rgb(127 127 127 / .35);border-left:3px solid var(--coral);border-radius:4px;padding:1rem 1.1rem;margin:1.6rem 0}
 </style>"""
 
@@ -200,6 +206,14 @@ FRAGMENT_POSTS = [
      'img': '/assets/news/david-and-husband-venice.jpg', 'img_w': 1600, 'img_h': 900, 'figure_cls': 'hero',
      'alt': 'David, founder of Out There Together, and his husband on the Grand Canal in Venice',
      'caption': 'David (left) and his husband in Venice, on an excursion from their cruise ship.'},
+    {'slug': 'gay-cruise-charter-or-ordinary-sailing', 'date_iso': '2026-12-09', 'date_txt': '9 December 2026', 'crumb': 'Charter or ordinary sailing?',
+     'title': 'Gay cruise charter or ordinary sailing? How to choose your first LGBTQ+ cruise',
+     'seo_title': 'Gay charter cruise or ordinary sailing? Your first LGBTQ+ cruise | Out There Together',
+     'desc': 'Full-ship gay charter or an ordinary cruise? Atlantis, VACAYA, Olivia and Brand g compared on crowd, price and booking, for UK first-timers.',
+     'summary': 'What a full-ship charter is, how Atlantis, VACAYA, Olivia and Brand g differ, what you really pay, and when an ordinary sailing is the better first cruise.',
+     'img': '/assets/news/david-and-husband-curacao.jpg', 'img_w': 1600, 'img_h': 900, 'figure_cls': 'hero',
+     'alt': 'David, founder of Out There Together, and his husband on the waterfront in Willemstad, Curaçao',
+     'caption': 'David and his husband in Willemstad, Curaçao, on a stop during a Caribbean cruise.'},
     {'slug': 'gay-cruises-uk-europe-2027', 'date_iso': '2026-12-04', 'date_txt': '4 December 2026', 'crumb': 'LGBTQ+ cruises from the UK and Europe in 2027',
      'title': 'LGBTQ+ cruises from the UK and Europe in 2027: charters, ship sailings and getting there',
      'seo_title': 'LGBTQ+ and gay cruises from the UK and Europe in 2027 | Out There Together',
