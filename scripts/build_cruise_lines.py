@@ -42,7 +42,7 @@ WEB_APP = "https://app.outtheretogether.com/sign-in"
 CSS_VERSION = "20261125-2"
 
 # Pages that exist outside this script. Kept here so the sitemap is whole.
-STATIC_PAGES = ["", "affiliate-disclosure/", "child-safety/", "terms/", "privacy/", "cookies/", "press/", "news/", "news/lgbtq-meetups-at-sea/", "news/gay-cruises-uk-europe-2027/"]
+STATIC_PAGES = ["", "affiliate-disclosure/", "child-safety/", "terms/", "privacy/", "cookies/", "press/", "news/", "news/out-there-together-featured-in-qx-magazine/", "news/gay-cruise-charter-or-ordinary-sailing/", "news/lgbtq-meetups-at-sea/", "news/gay-cruises-uk-europe-2027/"]
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December"]
