@@ -211,9 +211,12 @@ FRAGMENT_POSTS = [
      'seo_title': 'Gay charter cruise or ordinary sailing? Your first LGBTQ+ cruise | Out There Together',
      'desc': 'Full-ship gay charter or an ordinary cruise? Atlantis, VACAYA, Olivia and Brand g compared on crowd, price and booking, for UK first-timers.',
      'summary': 'What a full-ship charter is, how Atlantis, VACAYA, Olivia and Brand g differ, what you really pay, and when an ordinary sailing is the better first cruise.',
-     'img': '/assets/news/david-and-husband-curacao.jpg', 'img_w': 1600, 'img_h': 900, 'figure_cls': 'hero',
-     'alt': 'David, founder of Out There Together, and his husband on the waterfront in Willemstad, Curaçao',
-     'caption': 'David and his husband in Willemstad, Curaçao, on a stop during a Caribbean cruise.'},
+     'img': '/assets/news/atlantis-deck-party-oasis-2019.jpg', 'img_w': 1600, 'img_h': 900, 'figure_cls': 'hero',
+     'alt': 'A crowded deck party on an Atlantis Events charter, with a rainbow video screen and decorations',
+     # Third-party photo: CC BY-SA 4.0 needs the credit, licence link and source link (see assets/news/SOURCES.md).
+     'caption_html': 'An Atlantis Events deck party on Oasis of the Seas, 2019. Photo: RL0919, '
+                     '<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>, via '
+                     '<a href="https://commons.wikimedia.org/wiki/File:Party_on_Atlantis_Mediterranean_cruise.png" rel="noopener" target="_blank">Wikimedia Commons</a>, cropped.'},
     {'slug': 'gay-cruises-uk-europe-2027', 'date_iso': '2026-12-04', 'date_txt': '4 December 2026', 'crumb': 'LGBTQ+ cruises from the UK and Europe in 2027',
      'title': 'LGBTQ+ cruises from the UK and Europe in 2027: charters, ship sailings and getting there',
      'seo_title': 'LGBTQ+ and gay cruises from the UK and Europe in 2027 | Out There Together',
@@ -239,7 +242,7 @@ def build_fragment(post):
                 {'@type': 'ListItem', 'position': 3, 'name': post['crumb'], 'item': url}]},
         ]}
     figure = ('<figure class="' + post.get('figure_cls', 'hero portrait') + '"><img src="' + post['img'] + '" alt="' + html.escape(post['alt']) + '" width="' + str(post['img_w']) +
-              '" height="' + str(post['img_h']) + '"><figcaption>' + html.escape(post['caption']) + '</figcaption></figure>')
+              '" height="' + str(post['img_h']) + '"><figcaption>' + post.get('caption_html', html.escape(post.get('caption', ''))) + '</figcaption></figure>')
     page = (head(post['seo_title'], post['desc'], url, data) +
         '<main><div class="wrap news-article">\n<p class="crumbs"><a href="/news/">News</a></p>\n'
         '<h1>' + html.escape(post['title']) + '</h1>\n'
