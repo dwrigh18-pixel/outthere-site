@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "cruise_lines": [
     {
       "name": "Norwegian Cruise Line",
       "is_charter_operator": false,
       "members": 19,
-      "upcoming_sailings": 2007,
+      "upcoming_sailings": 2003,
       "ships": 21,
       "last_departure": "2028-10-29"
     },
     {
       "name": "Virgin Voyages",
       "is_charter_operator": false,
-      "members": 16,
-      "upcoming_sailings": 399,
+      "members": 17,
+      "upcoming_sailings": 398,
       "ships": 4,
       "last_departure": "2028-10-28"
     },
     {
       "name": "MSC Cruises",
       "is_charter_operator": false,
-      "members": 14,
-      "upcoming_sailings": 3840,
+      "members": 15,
+      "upcoming_sailings": 3837,
       "ships": 25,
       "last_departure": "2029-01-07"
     },
@@ -36,16 +36,16 @@
     {
       "name": "Atlantis Events",
       "is_charter_operator": true,
-      "members": 8,
-      "upcoming_sailings": 4,
-      "ships": 4,
-      "last_departure": "2027-08-08"
+      "members": 9,
+      "upcoming_sailings": 6,
+      "ships": 6,
+      "last_departure": "2027-10-30"
     },
     {
       "name": "Princess Cruises",
       "is_charter_operator": false,
       "members": 7,
-      "upcoming_sailings": 2252,
+      "upcoming_sailings": 2249,
       "ships": 17,
       "last_departure": "2029-08-21"
     },
@@ -58,26 +58,26 @@
       "last_departure": "2029-07-30"
     },
     {
-      "name": "Celebrity Cruises",
-      "is_charter_operator": false,
-      "members": 4,
-      "upcoming_sailings": 1491,
-      "ships": 21,
-      "last_departure": "2029-04-22"
-    },
-    {
       "name": "Royal Caribbean",
       "is_charter_operator": false,
-      "members": 4,
+      "members": 5,
       "upcoming_sailings": 3300,
       "ships": 31,
       "last_departure": "2029-04-30"
     },
     {
+      "name": "Celebrity Cruises",
+      "is_charter_operator": false,
+      "members": 4,
+      "upcoming_sailings": 1490,
+      "ships": 21,
+      "last_departure": "2029-04-22"
+    },
+    {
       "name": "Ambassador Cruise Line",
       "is_charter_operator": false,
       "members": 3,
-      "upcoming_sailings": 207,
+      "upcoming_sailings": 215,
       "ships": 4,
       "last_departure": "2029-09-01"
     },
@@ -98,20 +98,20 @@
       "last_departure": "2028-11-18"
     },
     {
+      "name": "Margaritaville at Sea",
+      "is_charter_operator": false,
+      "members": 2,
+      "upcoming_sailings": 327,
+      "ships": 3,
+      "last_departure": "2028-10-29"
+    },
+    {
       "name": "Disney Cruise Line",
       "is_charter_operator": false,
       "members": 1,
-      "upcoming_sailings": 861,
+      "upcoming_sailings": 859,
       "ships": 9,
       "last_departure": "2028-05-13"
-    },
-    {
-      "name": "Margaritaville at Sea",
-      "is_charter_operator": false,
-      "members": 1,
-      "upcoming_sailings": 328,
-      "ships": 3,
-      "last_departure": "2028-10-29"
     },
     {
       "name": "Silversea",
@@ -165,9 +165,9 @@
       "name": "VACAYA",
       "is_charter_operator": true,
       "members": 0,
-      "upcoming_sailings": 3,
-      "ships": 3,
-      "last_departure": "2027-07-27"
+      "upcoming_sailings": 8,
+      "ships": 7,
+      "last_departure": "2028-12-16"
     },
     {
       "name": "Viking River Cruises",
