@@ -1,13 +1,279 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "cruise_lines": [
     {
       "name": "Norwegian Cruise Line",
       "is_charter_operator": false,
-      "members": 24,
-      "upcoming_sailings": 2380,
+      "members": 23,
+      "upcoming_sailings": 2373,
       "ships": 21,
-      "last_departure": "2029-04-27"
+      "last_departure": "2029-04-27",
+      "facts": {
+        "regions": [
+          [
+            "Caribbean & Bahamas",
+            1179
+          ],
+          [
+            "Mediterranean",
+            234
+          ],
+          [
+            "Alaska",
+            206
+          ],
+          [
+            "Hawaii",
+            156
+          ],
+          [
+            "Northern Europe",
+            116
+          ],
+          [
+            "Other regions",
+            89
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Miami",
+            516
+          ],
+          [
+            "Port Canaveral",
+            280
+          ],
+          [
+            "Honolulu",
+            148
+          ],
+          [
+            "Seattle",
+            148
+          ],
+          [
+            "New York",
+            134
+          ],
+          [
+            "Philadelphia",
+            100
+          ]
+        ],
+        "ships": [
+          [
+            "Norwegian Aqua",
+            176
+          ],
+          [
+            "Norwegian Breakaway",
+            145
+          ],
+          [
+            "Norwegian Getaway",
+            140
+          ],
+          [
+            "Pride of America",
+            134
+          ],
+          [
+            "Norwegian Escape",
+            131
+          ],
+          [
+            "Norwegian Luna",
+            128
+          ],
+          [
+            "Norwegian Viva",
+            128
+          ],
+          [
+            "Norwegian Dawn",
+            126
+          ],
+          [
+            "Norwegian Encore",
+            125
+          ],
+          [
+            "Norwegian Joy",
+            120
+          ],
+          [
+            "Norwegian Prima",
+            117
+          ],
+          [
+            "Norwegian Jade",
+            110
+          ],
+          [
+            "Norwegian Aura",
+            106
+          ],
+          [
+            "Norwegian Epic",
+            105
+          ],
+          [
+            "Norwegian Gem",
+            105
+          ],
+          [
+            "Norwegian Bliss",
+            100
+          ],
+          [
+            "Norwegian Pearl",
+            98
+          ],
+          [
+            "Norwegian Spirit",
+            97
+          ],
+          [
+            "Norwegian Star",
+            85
+          ],
+          [
+            "Norwegian Jewel",
+            63
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Great Stirrup Cay",
+            810
+          ],
+          [
+            "Cozumel",
+            360
+          ],
+          [
+            "Nassau",
+            335
+          ],
+          [
+            "Puerto Plata",
+            308
+          ],
+          [
+            "Tortola",
+            294
+          ],
+          [
+            "St. Thomas",
+            278
+          ],
+          [
+            "Harvest Caye",
+            240
+          ],
+          [
+            "Roatán (Bay Islands)",
+            227
+          ],
+          [
+            "Costa Maya",
+            215
+          ],
+          [
+            "Juneau",
+            187
+          ]
+        ],
+        "nights_common": [
+          [
+            7,
+            1203
+          ],
+          [
+            4,
+            184
+          ],
+          [
+            10,
+            159
+          ],
+          [
+            11,
+            150
+          ],
+          [
+            5,
+            140
+          ]
+        ],
+        "nights_shortest": 1,
+        "nights_longest": 22,
+        "lgbtq_sailings": [
+          {
+            "company": "Diva Destinations",
+            "ship": "Norwegian Jade",
+            "ship_line": "Norwegian Cruise Line",
+            "departs": "2027-07-11",
+            "returns": "2027-07-18",
+            "from": "Ravenna"
+          }
+        ],
+        "safety": {
+          "sailings": 205,
+          "with_itinerary": 2370,
+          "countries": [
+            {
+              "name": "Jamaica",
+              "sailings": 159,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Jamaica",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Morocco",
+              "sailings": 18,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Morocco",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Brunei",
+              "sailings": 15,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Brunei",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Malaysia",
+              "sailings": 15,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Malaysia",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Tunisia",
+              "sailings": 8,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tunisia",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Grenada",
+              "sailings": 2,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Grenada",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Egypt",
+              "sailings": 1,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Egypt",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Samoa",
+              "sailings": 1,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Samoa",
+              "reviewed": "2026-09-30"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Virgin Voyages",
@@ -15,23 +281,721 @@
       "members": 23,
       "upcoming_sailings": 444,
       "ships": 4,
-      "last_departure": "2029-04-14"
+      "last_departure": "2029-04-14",
+      "facts": {
+        "regions": [
+          [
+            "Caribbean & Bahamas",
+            279
+          ],
+          [
+            "Mediterranean",
+            82
+          ],
+          [
+            "Alaska",
+            47
+          ],
+          [
+            "Mexico & Pacific Coast",
+            23
+          ],
+          [
+            "Northern Europe",
+            4
+          ],
+          [
+            "Hawaii",
+            1
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Miami",
+            221
+          ],
+          [
+            "San Juan",
+            64
+          ],
+          [
+            "Seattle",
+            45
+          ],
+          [
+            "Piraeus",
+            42
+          ],
+          [
+            "Barcelona",
+            38
+          ],
+          [
+            "Los Angeles",
+            25
+          ]
+        ],
+        "ships": [
+          [
+            "Scarlet Lady",
+            122
+          ],
+          [
+            "Valiant Lady",
+            117
+          ],
+          [
+            "Resilient Lady",
+            105
+          ],
+          [
+            "Brilliant Lady",
+            100
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "The Beach Club at Bimini",
+            212
+          ],
+          [
+            "Philipsburg",
+            75
+          ],
+          [
+            "Grand Turk",
+            59
+          ],
+          [
+            "Key West",
+            54
+          ],
+          [
+            "Puerto Plata",
+            52
+          ],
+          [
+            "Mykonos",
+            48
+          ],
+          [
+            "Ketchikan",
+            47
+          ],
+          [
+            "Sitka",
+            44
+          ],
+          [
+            "St. John's",
+            41
+          ],
+          [
+            "George Town",
+            39
+          ]
+        ],
+        "nights_common": [
+          [
+            7,
+            182
+          ],
+          [
+            5,
+            99
+          ],
+          [
+            4,
+            63
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            10,
+            21
+          ]
+        ],
+        "nights_shortest": 3,
+        "nights_longest": 18,
+        "lgbtq_sailings": [
+          {
+            "company": "Atlantis Events",
+            "ship": "Valiant Lady",
+            "ship_line": "Virgin Voyages",
+            "departs": "2027-03-27",
+            "returns": "2027-04-03",
+            "from": "San Juan"
+          },
+          {
+            "company": "Atlantis Events",
+            "ship": "Resilient Lady",
+            "ship_line": "Virgin Voyages",
+            "departs": "2027-08-08",
+            "returns": "2027-08-17",
+            "from": "Barcelona"
+          },
+          {
+            "company": "Atlantis Events",
+            "ship": "Scarlet Lady",
+            "ship_line": "Virgin Voyages",
+            "departs": "2027-08-22",
+            "returns": "2027-08-29",
+            "from": "Piraeus"
+          },
+          {
+            "company": "Atlantis Events",
+            "ship": "Brilliant Lady",
+            "ship_line": "Virgin Voyages",
+            "departs": "2027-10-30",
+            "returns": "2027-11-06",
+            "from": "Los Angeles"
+          }
+        ],
+        "safety": {
+          "sailings": 32,
+          "with_itinerary": 444,
+          "countries": [
+            {
+              "name": "Jamaica",
+              "sailings": 17,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Jamaica",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Morocco",
+              "sailings": 8,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Morocco",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Egypt",
+              "sailings": 4,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Egypt",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Saint Vincent and the Grenadines",
+              "sailings": 3,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Saint_Vincent_and_the_Grenadines",
+              "reviewed": "2026-09-30"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Carnival Cruise Line",
       "is_charter_operator": false,
-      "members": 18,
-      "upcoming_sailings": 3634,
+      "members": 19,
+      "upcoming_sailings": 3629,
       "ships": 31,
-      "last_departure": "2029-06-30"
+      "last_departure": "2029-06-30",
+      "facts": {
+        "regions": [
+          [
+            "Caribbean & Bahamas",
+            2861
+          ],
+          [
+            "Mexico & Pacific Coast",
+            374
+          ],
+          [
+            "Other regions",
+            140
+          ],
+          [
+            "Alaska",
+            104
+          ],
+          [
+            "South Pacific",
+            39
+          ],
+          [
+            "Hawaii",
+            29
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Miami",
+            734
+          ],
+          [
+            "Port Canaveral",
+            687
+          ],
+          [
+            "Galveston",
+            492
+          ],
+          [
+            "Long Beach",
+            380
+          ],
+          [
+            "New Orleans",
+            294
+          ],
+          [
+            "Jacksonville",
+            182
+          ]
+        ],
+        "ships": [
+          [
+            "Carnival Radiance",
+            214
+          ],
+          [
+            "Carnival Glory",
+            192
+          ],
+          [
+            "Carnival Conquest",
+            185
+          ],
+          [
+            "Carnival Elation",
+            182
+          ],
+          [
+            "Carnival Dream",
+            173
+          ],
+          [
+            "Mardi Gras",
+            172
+          ],
+          [
+            "Carnival Magic",
+            147
+          ],
+          [
+            "Carnival Sunrise",
+            145
+          ],
+          [
+            "Carnival Horizon",
+            134
+          ],
+          [
+            "Carnival Paradise",
+            134
+          ],
+          [
+            "Carnival Freedom",
+            129
+          ],
+          [
+            "Carnival Panorama",
+            123
+          ],
+          [
+            "Carnival Jubilee",
+            122
+          ],
+          [
+            "Carnival Valor",
+            121
+          ],
+          [
+            "Carnival Celebration",
+            120
+          ],
+          [
+            "Carnival Breeze",
+            119
+          ],
+          [
+            "Carnival Vista",
+            118
+          ],
+          [
+            "Carnival Sunshine",
+            117
+          ],
+          [
+            "Carnival Venezia",
+            116
+          ],
+          [
+            "Carnival Festivale",
+            99
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Celebration Key™",
+            1619
+          ],
+          [
+            "RelaxAway",
+            968
+          ],
+          [
+            "Cozumel",
+            939
+          ],
+          [
+            "Nassau",
+            679
+          ],
+          [
+            "Amber Cove",
+            409
+          ],
+          [
+            "Ensenada",
+            336
+          ],
+          [
+            "Isla Tropicale",
+            336
+          ],
+          [
+            "Progreso",
+            250
+          ],
+          [
+            "Grand Turk",
+            241
+          ],
+          [
+            "Cabo San Lucas",
+            221
+          ]
+        ],
+        "nights_common": [
+          [
+            4,
+            787
+          ],
+          [
+            7,
+            688
+          ],
+          [
+            5,
+            649
+          ],
+          [
+            8,
+            468
+          ],
+          [
+            6,
+            467
+          ]
+        ],
+        "nights_shortest": 3,
+        "nights_longest": 19,
+        "lgbtq_sailings": [],
+        "safety": {
+          "sailings": 218,
+          "with_itinerary": 3629,
+          "countries": [
+            {
+              "name": "Jamaica",
+              "sailings": 193,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Jamaica",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Grenada",
+              "sailings": 17,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Grenada",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Tunisia",
+              "sailings": 7,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tunisia",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Morocco",
+              "sailings": 1,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Morocco",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Papua New Guinea",
+              "sailings": 1,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Papua_New_Guinea",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Trinidad and Tobago",
+              "sailings": 1,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Trinidad_and_Tobago",
+              "reviewed": "2026-09-30"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "MSC Cruises",
       "is_charter_operator": false,
       "members": 17,
-      "upcoming_sailings": 3741,
+      "upcoming_sailings": 3730,
       "ships": 25,
-      "last_departure": "2029-01-07"
+      "last_departure": "2029-01-07",
+      "facts": {
+        "regions": [
+          [
+            "Mediterranean",
+            2048
+          ],
+          [
+            "Caribbean & Bahamas",
+            862
+          ],
+          [
+            "Northern Europe",
+            387
+          ],
+          [
+            "South America",
+            189
+          ],
+          [
+            "Canaries",
+            78
+          ],
+          [
+            "Other regions",
+            68
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Miami",
+            350
+          ],
+          [
+            "Marseille",
+            270
+          ],
+          [
+            "Barcelona",
+            248
+          ],
+          [
+            "Genoa",
+            238
+          ],
+          [
+            "Port Canaveral",
+            224
+          ],
+          [
+            "Civitavecchia",
+            192
+          ]
+        ],
+        "ships": [
+          [
+            "MSC World Asia",
+            291
+          ],
+          [
+            "MSC Seaview",
+            265
+          ],
+          [
+            "MSC Fantasia",
+            235
+          ],
+          [
+            "MSC Musica",
+            225
+          ],
+          [
+            "MSC Virtuosa",
+            217
+          ],
+          [
+            "MSC World Europa",
+            215
+          ],
+          [
+            "MSC Euribia",
+            197
+          ],
+          [
+            "MSC Sinfonia",
+            176
+          ],
+          [
+            "MSC Splendida",
+            172
+          ],
+          [
+            "MSC Magnifica",
+            160
+          ],
+          [
+            "MSC Preziosa",
+            159
+          ],
+          [
+            "MSC Opera",
+            153
+          ],
+          [
+            "MSC Seashore",
+            141
+          ],
+          [
+            "MSC Divina",
+            129
+          ],
+          [
+            "MSC Lirica",
+            125
+          ],
+          [
+            "MSC Meraviglia",
+            115
+          ],
+          [
+            "MSC Seaside",
+            115
+          ],
+          [
+            "MSC World America",
+            114
+          ],
+          [
+            "MSC Armonia",
+            110
+          ],
+          [
+            "MSC Grandiosa",
+            110
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Marseille",
+            1112
+          ],
+          [
+            "Barcelona",
+            1009
+          ],
+          [
+            "Genoa",
+            965
+          ],
+          [
+            "Ocean Cay Msc Marine Reserve",
+            691
+          ],
+          [
+            "Civitavecchia",
+            653
+          ],
+          [
+            "Naples",
+            630
+          ],
+          [
+            "Palermo",
+            525
+          ],
+          [
+            "Nassau",
+            453
+          ],
+          [
+            "Valletta",
+            443
+          ],
+          [
+            "Livorno",
+            342
+          ]
+        ],
+        "nights_common": [
+          [
+            7,
+            2411
+          ],
+          [
+            14,
+            278
+          ],
+          [
+            4,
+            172
+          ],
+          [
+            10,
+            160
+          ],
+          [
+            3,
+            133
+          ]
+        ],
+        "nights_shortest": 1,
+        "nights_longest": 132,
+        "lgbtq_sailings": [],
+        "safety": {
+          "sailings": 512,
+          "with_itinerary": 3713,
+          "countries": [
+            {
+              "name": "Tunisia",
+              "sailings": 273,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tunisia",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Morocco",
+              "sailings": 98,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Morocco",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Saint Vincent and the Grenadines",
+              "sailings": 64,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Saint_Vincent_and_the_Grenadines",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Jamaica",
+              "sailings": 55,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Jamaica",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Egypt",
+              "sailings": 26,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Egypt",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Samoa",
+              "sailings": 5,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Samoa",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Trinidad and Tobago",
+              "sailings": 3,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Trinidad_and_Tobago",
+              "reviewed": "2026-09-30"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Atlantis Events",
@@ -39,31 +1003,985 @@
       "members": 16,
       "upcoming_sailings": 6,
       "ships": 6,
-      "last_departure": "2027-10-30"
+      "last_departure": "2027-10-30",
+      "facts": {
+        "regions": [
+          [
+            "Caribbean & Bahamas",
+            2
+          ],
+          [
+            "Mediterranean",
+            2
+          ],
+          [
+            "Mexico & Pacific Coast",
+            1
+          ],
+          [
+            "Northern Europe",
+            1
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Barcelona",
+            1
+          ],
+          [
+            "Copenhagen",
+            1
+          ],
+          [
+            "Los Angeles",
+            1
+          ],
+          [
+            "Miami",
+            1
+          ],
+          [
+            "Piraeus",
+            1
+          ],
+          [
+            "San Juan",
+            1
+          ]
+        ],
+        "ships": [
+          [
+            "Allure of the Seas",
+            1
+          ],
+          [
+            "Brilliant Lady",
+            1
+          ],
+          [
+            "Oceania Marina",
+            1
+          ],
+          [
+            "Resilient Lady",
+            1
+          ],
+          [
+            "Scarlet Lady",
+            1
+          ],
+          [
+            "Valiant Lady",
+            1
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Aarhus",
+            1
+          ],
+          [
+            "Cabo San Lucas",
+            1
+          ],
+          [
+            "Cannes",
+            1
+          ],
+          [
+            "Catania",
+            1
+          ],
+          [
+            "Civitavecchia",
+            1
+          ],
+          [
+            "Cozumel",
+            1
+          ],
+          [
+            "Gdańsk",
+            1
+          ],
+          [
+            "Helsinki",
+            1
+          ],
+          [
+            "Heraklion",
+            1
+          ],
+          [
+            "Ibiza",
+            1
+          ]
+        ],
+        "nights_common": [
+          [
+            7,
+            4
+          ],
+          [
+            9,
+            2
+          ]
+        ],
+        "nights_shortest": 7,
+        "nights_longest": 9,
+        "lgbtq_sailings": [
+          {
+            "company": "Atlantis Events",
+            "ship": "Allure of the Seas",
+            "ship_line": "Royal Caribbean",
+            "departs": "2027-03-07",
+            "returns": "2027-03-14",
+            "from": "Miami"
+          },
+          {
+            "company": "Atlantis Events",
+            "ship": "Valiant Lady",
+            "ship_line": "Virgin Voyages",
+            "departs": "2027-03-27",
+            "returns": "2027-04-03",
+            "from": "San Juan"
+          },
+          {
+            "company": "Atlantis Events",
+            "ship": "Oceania Marina",
+            "ship_line": "Oceania Cruises",
+            "departs": "2027-07-06",
+            "returns": "2027-07-15",
+            "from": "Copenhagen"
+          },
+          {
+            "company": "Atlantis Events",
+            "ship": "Resilient Lady",
+            "ship_line": "Virgin Voyages",
+            "departs": "2027-08-08",
+            "returns": "2027-08-17",
+            "from": "Barcelona"
+          },
+          {
+            "company": "Atlantis Events",
+            "ship": "Scarlet Lady",
+            "ship_line": "Virgin Voyages",
+            "departs": "2027-08-22",
+            "returns": "2027-08-29",
+            "from": "Piraeus"
+          },
+          {
+            "company": "Atlantis Events",
+            "ship": "Brilliant Lady",
+            "ship_line": "Virgin Voyages",
+            "departs": "2027-10-30",
+            "returns": "2027-11-06",
+            "from": "Los Angeles"
+          }
+        ],
+        "safety": null
+      }
     },
     {
       "name": "Royal Caribbean",
       "is_charter_operator": false,
-      "members": 14,
-      "upcoming_sailings": 3248,
+      "members": 15,
+      "upcoming_sailings": 3235,
       "ships": 31,
-      "last_departure": "2029-04-30"
+      "last_departure": "2029-04-30",
+      "facts": {
+        "regions": [
+          [
+            "Caribbean & Bahamas",
+            1910
+          ],
+          [
+            "Mediterranean",
+            318
+          ],
+          [
+            "Alaska",
+            298
+          ],
+          [
+            "Mexico & Pacific Coast",
+            250
+          ],
+          [
+            "Asia",
+            197
+          ],
+          [
+            "Other regions",
+            61
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Port Canaveral",
+            432
+          ],
+          [
+            "Fort Lauderdale",
+            339
+          ],
+          [
+            "Miami",
+            309
+          ],
+          [
+            "Tampa",
+            275
+          ],
+          [
+            "Los Angeles",
+            204
+          ],
+          [
+            "Galveston",
+            200
+          ]
+        ],
+        "ships": [
+          [
+            "Anthem of the Seas",
+            216
+          ],
+          [
+            "Ovation of the Seas",
+            157
+          ],
+          [
+            "Utopia of the Seas",
+            139
+          ],
+          [
+            "Jewel of the Seas",
+            133
+          ],
+          [
+            "Liberty of the Seas",
+            130
+          ],
+          [
+            "Navigator of the Seas",
+            129
+          ],
+          [
+            "Legend of the Seas",
+            121
+          ],
+          [
+            "Brilliance of the Seas",
+            110
+          ],
+          [
+            "Grandeur of the Seas",
+            109
+          ],
+          [
+            "Rhapsody of the Seas",
+            107
+          ],
+          [
+            "Harmony of the Seas",
+            106
+          ],
+          [
+            "Enchantment of the Seas",
+            105
+          ],
+          [
+            "Oasis of the Seas",
+            104
+          ],
+          [
+            "Freedom of the Seas",
+            101
+          ],
+          [
+            "Serenade of the Seas",
+            101
+          ],
+          [
+            "Independence of the Seas",
+            100
+          ],
+          [
+            "Explorer of the Seas",
+            98
+          ],
+          [
+            "Star of the Seas",
+            98
+          ],
+          [
+            "Spectrum of the Seas",
+            97
+          ],
+          [
+            "Radiance of the Seas",
+            94
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Perfect Day CocoCay",
+            931
+          ],
+          [
+            "Cozumel",
+            670
+          ],
+          [
+            "Nassau",
+            619
+          ],
+          [
+            "Puerto Costa Maya",
+            577
+          ],
+          [
+            "Roatan",
+            264
+          ],
+          [
+            "Charlotte Amalie",
+            257
+          ],
+          [
+            "Skagway",
+            255
+          ],
+          [
+            "Philipsburg",
+            236
+          ],
+          [
+            "Denali",
+            222
+          ],
+          [
+            "Sitka",
+            200
+          ]
+        ],
+        "nights_common": [
+          [
+            7,
+            1336
+          ],
+          [
+            4,
+            473
+          ],
+          [
+            5,
+            365
+          ],
+          [
+            3,
+            338
+          ],
+          [
+            8,
+            200
+          ]
+        ],
+        "nights_shortest": 2,
+        "nights_longest": 25,
+        "lgbtq_sailings": [
+          {
+            "company": "Atlantis Events",
+            "ship": "Allure of the Seas",
+            "ship_line": "Royal Caribbean",
+            "departs": "2027-03-07",
+            "returns": "2027-03-14",
+            "from": "Miami"
+          },
+          {
+            "company": "Tryst Cruises",
+            "ship": "Wonder of the Seas",
+            "ship_line": "Royal Caribbean",
+            "departs": "2028-02-04",
+            "returns": "2028-02-11",
+            "from": "Miami"
+          }
+        ],
+        "safety": {
+          "sailings": 254,
+          "with_itinerary": 3235,
+          "countries": [
+            {
+              "name": "Jamaica",
+              "sailings": 88,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Jamaica",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Malaysia",
+              "sailings": 82,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Malaysia",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Morocco",
+              "sailings": 39,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Morocco",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Egypt",
+              "sailings": 30,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Egypt",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Grenada",
+              "sailings": 10,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Grenada",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Saint Vincent and the Grenadines",
+              "sailings": 10,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Saint_Vincent_and_the_Grenadines",
+              "reviewed": "2026-09-30"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Princess Cruises",
       "is_charter_operator": false,
       "members": 9,
-      "upcoming_sailings": 2228,
+      "upcoming_sailings": 2224,
       "ships": 17,
-      "last_departure": "2029-08-21"
+      "last_departure": "2029-08-21",
+      "facts": {
+        "regions": [
+          [
+            "Caribbean & Bahamas",
+            511
+          ],
+          [
+            "Alaska",
+            381
+          ],
+          [
+            "Mediterranean",
+            313
+          ],
+          [
+            "Asia",
+            211
+          ],
+          [
+            "Northern Europe",
+            192
+          ],
+          [
+            "Australia & New Zealand",
+            183
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Fort Lauderdale",
+            358
+          ],
+          [
+            "Vancouver",
+            224
+          ],
+          [
+            "Tokyo",
+            167
+          ],
+          [
+            "Los Angeles",
+            165
+          ],
+          [
+            "Southampton",
+            140
+          ],
+          [
+            "Sydney",
+            123
+          ]
+        ],
+        "ships": [
+          [
+            "Sun Princess",
+            237
+          ],
+          [
+            "Regal Princess",
+            186
+          ],
+          [
+            "Emerald Princess",
+            152
+          ],
+          [
+            "Enchanted Princess",
+            151
+          ],
+          [
+            "Star Princess",
+            151
+          ],
+          [
+            "Grand Princess",
+            150
+          ],
+          [
+            "Caribbean Princess",
+            147
+          ],
+          [
+            "Discovery Princess",
+            142
+          ],
+          [
+            "Crown Princess",
+            137
+          ],
+          [
+            "Sky Princess",
+            118
+          ],
+          [
+            "Coral Princess",
+            108
+          ],
+          [
+            "Sapphire Princess",
+            107
+          ],
+          [
+            "Diamond Princess",
+            104
+          ],
+          [
+            "Royal Princess",
+            104
+          ],
+          [
+            "Island Princess",
+            88
+          ],
+          [
+            "Ruby Princess",
+            73
+          ],
+          [
+            "Majestic Princess",
+            69
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Ft. Lauderdale",
+            494
+          ],
+          [
+            "Ketchikan",
+            459
+          ],
+          [
+            "Juneau",
+            456
+          ],
+          [
+            "Skagway",
+            401
+          ],
+          [
+            "Crete",
+            374
+          ],
+          [
+            "Sicily",
+            358
+          ],
+          [
+            "Glacier Bay National Park",
+            321
+          ],
+          [
+            "Kotor",
+            316
+          ],
+          [
+            "Amber Cove",
+            275
+          ],
+          [
+            "San Juan",
+            266
+          ]
+        ],
+        "nights_common": [
+          [
+            7,
+            712
+          ],
+          [
+            14,
+            397
+          ],
+          [
+            10,
+            132
+          ],
+          [
+            16,
+            94
+          ],
+          [
+            21,
+            90
+          ]
+        ],
+        "nights_shortest": 2,
+        "nights_longest": 140,
+        "lgbtq_sailings": [],
+        "safety": {
+          "sailings": 186,
+          "with_itinerary": 2224,
+          "countries": [
+            {
+              "name": "Grenada",
+              "sailings": 78,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Grenada",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Malaysia",
+              "sailings": 37,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Malaysia",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Samoa",
+              "sailings": 24,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Samoa",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Jamaica",
+              "sailings": 21,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Jamaica",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Morocco",
+              "sailings": 20,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Morocco",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Papua New Guinea",
+              "sailings": 9,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Papua_New_Guinea",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Egypt",
+              "sailings": 3,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Egypt",
+              "reviewed": "2026-08-12"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Celebrity Cruises",
       "is_charter_operator": false,
       "members": 6,
-      "upcoming_sailings": 1481,
+      "upcoming_sailings": 1479,
       "ships": 21,
-      "last_departure": "2029-04-22"
+      "last_departure": "2029-04-22",
+      "facts": {
+        "regions": [
+          [
+            "Caribbean & Bahamas",
+            392
+          ],
+          [
+            "Galápagos",
+            381
+          ],
+          [
+            "Alaska",
+            189
+          ],
+          [
+            "Other regions",
+            174
+          ],
+          [
+            "Mediterranean",
+            121
+          ],
+          [
+            "Northern Europe",
+            64
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Baltra Island",
+            381
+          ],
+          [
+            "Fort Lauderdale",
+            226
+          ],
+          [
+            "Vancouver",
+            122
+          ],
+          [
+            "Miami",
+            62
+          ],
+          [
+            "Budapest",
+            55
+          ],
+          [
+            "Barcelona",
+            53
+          ]
+        ],
+        "ships": [
+          [
+            "Celebrity Flora",
+            381
+          ],
+          [
+            "Celebrity Solstice",
+            127
+          ],
+          [
+            "Celebrity Equinox",
+            90
+          ],
+          [
+            "Celebrity Summit",
+            76
+          ],
+          [
+            "Celebrity Apex",
+            69
+          ],
+          [
+            "Celebrity Compass",
+            64
+          ],
+          [
+            "Celebrity Reflection",
+            63
+          ],
+          [
+            "Celebrity Eclipse",
+            61
+          ],
+          [
+            "Celebrity Xcel",
+            60
+          ],
+          [
+            "Celebrity Beyond",
+            56
+          ],
+          [
+            "Celebrity Constellation",
+            55
+          ],
+          [
+            "Celebrity Seeker",
+            54
+          ],
+          [
+            "Celebrity Edge",
+            51
+          ],
+          [
+            "Celebrity Infinity",
+            49
+          ],
+          [
+            "Celebrity Ascent",
+            45
+          ],
+          [
+            "Celebrity Millennium",
+            45
+          ],
+          [
+            "Celebrity Wanderer",
+            37
+          ],
+          [
+            "Celebrity Silhouette",
+            35
+          ],
+          [
+            "Celebrity Roamer",
+            24
+          ],
+          [
+            "Celebrity Xcite",
+            21
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Quito",
+            889
+          ],
+          [
+            "Daphne Island",
+            381
+          ],
+          [
+            "Puerto Ayora",
+            381
+          ],
+          [
+            "Lima",
+            297
+          ],
+          [
+            "Denali",
+            208
+          ],
+          [
+            "Seward",
+            199
+          ],
+          [
+            "Vienna",
+            197
+          ],
+          [
+            "The Sacred Valley",
+            196
+          ],
+          [
+            "Bartolome Island",
+            194
+          ],
+          [
+            "Egas Port",
+            194
+          ]
+        ],
+        "nights_common": [
+          [
+            7,
+            519
+          ],
+          [
+            10,
+            152
+          ],
+          [
+            11,
+            152
+          ],
+          [
+            12,
+            112
+          ],
+          [
+            9,
+            111
+          ]
+        ],
+        "nights_shortest": 3,
+        "nights_longest": 18,
+        "lgbtq_sailings": [
+          {
+            "company": "VACAYA",
+            "ship": "Celebrity Beyond",
+            "ship_line": "Celebrity Cruises",
+            "departs": "2027-02-14",
+            "returns": "2027-02-21",
+            "from": "Fort Lauderdale"
+          },
+          {
+            "company": "La Demence",
+            "ship": "Celebrity Equinox",
+            "ship_line": "Celebrity Cruises",
+            "departs": "2027-07-15",
+            "returns": "2027-07-24",
+            "from": "Barcelona"
+          },
+          {
+            "company": "Tryst Cruises",
+            "ship": "Celebrity Beyond",
+            "ship_line": "Celebrity Cruises",
+            "departs": "2027-10-31",
+            "returns": "2027-11-06",
+            "from": "Fort Lauderdale"
+          }
+        ],
+        "safety": {
+          "sailings": 68,
+          "with_itinerary": 1479,
+          "countries": [
+            {
+              "name": "Morocco",
+              "sailings": 26,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Morocco",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Jamaica",
+              "sailings": 14,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Jamaica",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Egypt",
+              "sailings": 11,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Egypt",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Grenada",
+              "sailings": 7,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Grenada",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Malaysia",
+              "sailings": 6,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Malaysia",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Saint Vincent and the Grenadines",
+              "sailings": 2,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Saint_Vincent_and_the_Grenadines",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Samoa",
+              "sailings": 2,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Samoa",
+              "reviewed": "2026-09-30"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "P&O Cruises",
@@ -71,23 +1989,667 @@
       "members": 6,
       "upcoming_sailings": 890,
       "ships": 7,
-      "last_departure": "2029-07-30"
+      "last_departure": "2029-07-30",
+      "facts": {
+        "regions": [
+          [
+            "Northern Europe",
+            217
+          ],
+          [
+            "Canaries",
+            203
+          ],
+          [
+            "Caribbean & Bahamas",
+            192
+          ],
+          [
+            "Mediterranean",
+            185
+          ],
+          [
+            "Other regions",
+            36
+          ],
+          [
+            "Asia",
+            5
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Southampton",
+            389
+          ],
+          [
+            "Santa Cruz de Tenerife",
+            147
+          ],
+          [
+            "Valletta",
+            116
+          ],
+          [
+            "Bridgetown",
+            110
+          ],
+          [
+            "Antigua",
+            44
+          ],
+          [
+            "Basseterre",
+            36
+          ]
+        ],
+        "ships": [
+          [
+            "Azura",
+            289
+          ],
+          [
+            "Arvia",
+            175
+          ],
+          [
+            "Iona",
+            145
+          ],
+          [
+            "Ventura",
+            85
+          ],
+          [
+            "Britannia",
+            74
+          ],
+          [
+            "Arcadia",
+            73
+          ],
+          [
+            "Aurora",
+            49
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Tenerife",
+            239
+          ],
+          [
+            "Madeira",
+            221
+          ],
+          [
+            "Antigua",
+            199
+          ],
+          [
+            "Gran Canaria",
+            194
+          ],
+          [
+            "St Maarten",
+            193
+          ],
+          [
+            "Castries",
+            172
+          ],
+          [
+            "Grenada",
+            160
+          ],
+          [
+            "Basseterre",
+            156
+          ],
+          [
+            "Tortola",
+            145
+          ],
+          [
+            "Bridgetown",
+            139
+          ]
+        ],
+        "nights_common": [
+          [
+            14,
+            415
+          ],
+          [
+            7,
+            262
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            12,
+            20
+          ],
+          [
+            4,
+            19
+          ]
+        ],
+        "nights_shortest": 3,
+        "nights_longest": 125,
+        "lgbtq_sailings": [],
+        "safety": {
+          "sailings": 289,
+          "with_itinerary": 889,
+          "countries": [
+            {
+              "name": "Grenada",
+              "sailings": 160,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Grenada",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Morocco",
+              "sailings": 100,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Morocco",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Saint Vincent and the Grenadines",
+              "sailings": 13,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Saint_Vincent_and_the_Grenadines",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Papua New Guinea",
+              "sailings": 12,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Papua_New_Guinea",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Malaysia",
+              "sailings": 9,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Malaysia",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Tunisia",
+              "sailings": 8,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tunisia",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Jamaica",
+              "sailings": 6,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Jamaica",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Samoa",
+              "sailings": 6,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Samoa",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Trinidad and Tobago",
+              "sailings": 4,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Trinidad_and_Tobago",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Egypt",
+              "sailings": 3,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Egypt",
+              "reviewed": "2026-08-12"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Holland America Line",
       "is_charter_operator": false,
       "members": 5,
-      "upcoming_sailings": 1998,
+      "upcoming_sailings": 1991,
       "ships": 11,
-      "last_departure": "2029-05-03"
+      "last_departure": "2029-05-03",
+      "facts": {
+        "regions": [
+          [
+            "Alaska",
+            1044
+          ],
+          [
+            "Northern Europe",
+            292
+          ],
+          [
+            "Mediterranean",
+            172
+          ],
+          [
+            "Caribbean & Bahamas",
+            159
+          ],
+          [
+            "Asia",
+            73
+          ],
+          [
+            "Canada & New England",
+            54
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Vancouver",
+            603
+          ],
+          [
+            "Anchorage",
+            202
+          ],
+          [
+            "Fort Lauderdale",
+            192
+          ],
+          [
+            "Rotterdam",
+            160
+          ],
+          [
+            "Fairbanks",
+            150
+          ],
+          [
+            "Seattle",
+            68
+          ]
+        ],
+        "ships": [
+          [
+            "Koningsdam",
+            280
+          ],
+          [
+            "Zaandam",
+            252
+          ],
+          [
+            "Nieuw Amsterdam",
+            233
+          ],
+          [
+            "Eurodam",
+            222
+          ],
+          [
+            "Oosterdam",
+            205
+          ],
+          [
+            "Nieuw Statendam",
+            188
+          ],
+          [
+            "Rotterdam",
+            174
+          ],
+          [
+            "Westerdam",
+            171
+          ],
+          [
+            "Zuiderdam",
+            131
+          ],
+          [
+            "Noordam",
+            72
+          ],
+          [
+            "Volendam",
+            63
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Skagway",
+            1033
+          ],
+          [
+            "Juneau",
+            909
+          ],
+          [
+            "Denali National Park",
+            906
+          ],
+          [
+            "Ketchikan",
+            876
+          ],
+          [
+            "Fairbanks",
+            617
+          ],
+          [
+            "Whittier",
+            464
+          ],
+          [
+            "Whitehorse",
+            437
+          ],
+          [
+            "Vancouver",
+            412
+          ],
+          [
+            "Glacier Bay",
+            411
+          ],
+          [
+            "Anchorage",
+            408
+          ]
+        ],
+        "nights_common": [
+          [
+            7,
+            414
+          ],
+          [
+            14,
+            361
+          ],
+          [
+            11,
+            226
+          ],
+          [
+            10,
+            167
+          ],
+          [
+            12,
+            149
+          ]
+        ],
+        "nights_shortest": 1,
+        "nights_longest": 129,
+        "lgbtq_sailings": [
+          {
+            "company": "Olivia Travel",
+            "ship": "Eurodam",
+            "ship_line": "Holland America Line",
+            "departs": "2027-02-13",
+            "returns": "2027-02-20",
+            "from": "Fort Lauderdale"
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Eurodam",
+            "ship_line": "Holland America Line",
+            "departs": "2028-01-29",
+            "returns": "2028-02-05",
+            "from": ""
+          }
+        ],
+        "safety": {
+          "sailings": 173,
+          "with_itinerary": 1991,
+          "countries": [
+            {
+              "name": "Morocco",
+              "sailings": 67,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Morocco",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Jamaica",
+              "sailings": 43,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Jamaica",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Egypt",
+              "sailings": 24,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Egypt",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Tunisia",
+              "sailings": 18,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tunisia",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Malaysia",
+              "sailings": 17,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Malaysia",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Trinidad and Tobago",
+              "sailings": 10,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Trinidad_and_Tobago",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Papua New Guinea",
+              "sailings": 7,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Papua_New_Guinea",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Samoa",
+              "sailings": 3,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Samoa",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Brunei",
+              "sailings": 2,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Brunei",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Saint Vincent and the Grenadines",
+              "sailings": 2,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Saint_Vincent_and_the_Grenadines",
+              "reviewed": "2026-09-30"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Ambassador Cruise Line",
       "is_charter_operator": false,
       "members": 3,
-      "upcoming_sailings": 211,
+      "upcoming_sailings": 210,
       "ships": 4,
-      "last_departure": "2029-09-01"
+      "last_departure": "2029-09-01",
+      "facts": {
+        "regions": [
+          [
+            "Northern Europe",
+            146
+          ],
+          [
+            "Caribbean & Bahamas",
+            32
+          ],
+          [
+            "Mediterranean",
+            20
+          ],
+          [
+            "Canaries",
+            8
+          ],
+          [
+            "Other regions",
+            4
+          ]
+        ],
+        "departure_ports": [
+          [
+            "London",
+            102
+          ],
+          [
+            "Bridgetown",
+            25
+          ],
+          [
+            "Bremerhaven",
+            17
+          ],
+          [
+            "Belfast",
+            11
+          ],
+          [
+            "Dundee",
+            11
+          ],
+          [
+            "Liverpool",
+            11
+          ]
+        ],
+        "ships": [
+          [
+            "Ambition",
+            88
+          ],
+          [
+            "Ambience",
+            67
+          ],
+          [
+            "Ambella",
+            28
+          ],
+          [
+            "Renaissance",
+            27
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Pointe-a-Pitre",
+            34
+          ],
+          [
+            "Willemstad",
+            33
+          ],
+          [
+            "Honfleur",
+            32
+          ],
+          [
+            "Castries",
+            26
+          ],
+          [
+            "Vigo",
+            26
+          ],
+          [
+            "Leixoes",
+            25
+          ],
+          [
+            "IJmuiden",
+            24
+          ],
+          [
+            "St. John's",
+            24
+          ],
+          [
+            "Alesund",
+            23
+          ],
+          [
+            "Geiranger",
+            22
+          ]
+        ],
+        "nights_common": [
+          [
+            14,
+            31
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            7,
+            16
+          ],
+          [
+            5,
+            15
+          ]
+        ],
+        "nights_shortest": 1,
+        "nights_longest": 45,
+        "lgbtq_sailings": [],
+        "safety": {
+          "sailings": 35,
+          "with_itinerary": 210,
+          "countries": [
+            {
+              "name": "Grenada",
+              "sailings": 18,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Grenada",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Morocco",
+              "sailings": 8,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Morocco",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Trinidad and Tobago",
+              "sailings": 8,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Trinidad_and_Tobago",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Saint Vincent and the Grenadines",
+              "sailings": 7,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Saint_Vincent_and_the_Grenadines",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Jamaica",
+              "sailings": 4,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Jamaica",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Tunisia",
+              "sailings": 2,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tunisia",
+              "reviewed": "2026-08-12"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Celestyal",
@@ -95,7 +2657,128 @@
       "members": 2,
       "upcoming_sailings": 467,
       "ships": 2,
-      "last_departure": "2028-11-18"
+      "last_departure": "2028-11-18",
+      "facts": {
+        "regions": [
+          [
+            "Mediterranean",
+            467
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Piraeus",
+            433
+          ],
+          [
+            "Barcelona",
+            18
+          ],
+          [
+            "Lisbon",
+            13
+          ],
+          [
+            "Istanbul",
+            3
+          ]
+        ],
+        "ships": [
+          [
+            "Discovery",
+            318
+          ],
+          [
+            "Journey",
+            149
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Kusadasi",
+            420
+          ],
+          [
+            "Mykonos",
+            409
+          ],
+          [
+            "Santorini",
+            409
+          ],
+          [
+            "Patmos",
+            285
+          ],
+          [
+            "Rhodes",
+            270
+          ],
+          [
+            "Heraklion",
+            246
+          ],
+          [
+            "Crete",
+            119
+          ],
+          [
+            "Milos",
+            119
+          ],
+          [
+            "Bari",
+            48
+          ],
+          [
+            "Corfu",
+            48
+          ]
+        ],
+        "nights_common": [
+          [
+            3,
+            144
+          ],
+          [
+            4,
+            141
+          ],
+          [
+            7,
+            130
+          ],
+          [
+            14,
+            46
+          ],
+          [
+            8,
+            3
+          ]
+        ],
+        "nights_shortest": 3,
+        "nights_longest": 22,
+        "lgbtq_sailings": [],
+        "safety": {
+          "sailings": 34,
+          "with_itinerary": 467,
+          "countries": [
+            {
+              "name": "Morocco",
+              "sailings": 29,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Morocco",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Egypt",
+              "sailings": 5,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Egypt",
+              "reviewed": "2026-08-12"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Margaritaville at Sea",
@@ -103,7 +2786,126 @@
       "members": 2,
       "upcoming_sailings": 323,
       "ships": 3,
-      "last_departure": "2028-10-29"
+      "last_departure": "2028-10-29",
+      "facts": {
+        "regions": [
+          [
+            "Caribbean & Bahamas",
+            323
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Tampa",
+            121
+          ],
+          [
+            "Palm Beach",
+            107
+          ],
+          [
+            "Galveston",
+            56
+          ],
+          [
+            "Miami",
+            39
+          ]
+        ],
+        "ships": [
+          [
+            "Margaritaville at Sea Islander",
+            121
+          ],
+          [
+            "Margaritaville at Sea Paradise",
+            107
+          ],
+          [
+            "Margaritaville at Sea Beachcomber",
+            95
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Cozumel",
+            146
+          ],
+          [
+            "Key West",
+            92
+          ],
+          [
+            "Freeport",
+            84
+          ],
+          [
+            "Nassau",
+            73
+          ],
+          [
+            "Progreso",
+            63
+          ],
+          [
+            "George Town",
+            47
+          ],
+          [
+            "Belize City",
+            41
+          ],
+          [
+            "Puerto Plata",
+            27
+          ],
+          [
+            "Montego Bay",
+            25
+          ],
+          [
+            "Roatan",
+            18
+          ]
+        ],
+        "nights_common": [
+          [
+            7,
+            98
+          ],
+          [
+            4,
+            78
+          ],
+          [
+            5,
+            72
+          ],
+          [
+            3,
+            45
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "nights_shortest": 2,
+        "nights_longest": 10,
+        "lgbtq_sailings": [],
+        "safety": {
+          "sailings": 41,
+          "with_itinerary": 323,
+          "countries": [
+            {
+              "name": "Jamaica",
+              "sailings": 41,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Jamaica",
+              "reviewed": "2026-09-30"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "La Demence",
@@ -111,15 +2913,251 @@
       "members": 1,
       "upcoming_sailings": 1,
       "ships": 1,
-      "last_departure": "2027-07-15"
+      "last_departure": "2027-07-15",
+      "facts": {
+        "regions": [
+          [
+            "Mediterranean",
+            1
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Barcelona",
+            1
+          ]
+        ],
+        "ships": [
+          [
+            "Celebrity Equinox",
+            1
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Cagliari",
+            1
+          ],
+          [
+            "Naples",
+            1
+          ],
+          [
+            "Palermo",
+            1
+          ],
+          [
+            "Portofino",
+            1
+          ],
+          [
+            "Valletta",
+            1
+          ],
+          [
+            "Villefranche-sur-Mer",
+            1
+          ]
+        ],
+        "nights_common": [
+          [
+            9,
+            1
+          ]
+        ],
+        "nights_shortest": 9,
+        "nights_longest": 9,
+        "lgbtq_sailings": [
+          {
+            "company": "La Demence",
+            "ship": "Celebrity Equinox",
+            "ship_line": "Celebrity Cruises",
+            "departs": "2027-07-15",
+            "returns": "2027-07-24",
+            "from": "Barcelona"
+          }
+        ],
+        "safety": null
+      }
     },
     {
       "name": "Marella Cruises",
       "is_charter_operator": false,
       "members": 1,
-      "upcoming_sailings": 541,
+      "upcoming_sailings": 540,
       "ships": 5,
-      "last_departure": "2028-10-24"
+      "last_departure": "2028-10-24",
+      "facts": {
+        "regions": [
+          [
+            "Mediterranean",
+            281
+          ],
+          [
+            "Canaries",
+            146
+          ],
+          [
+            "Caribbean & Bahamas",
+            111
+          ],
+          [
+            "Other regions",
+            2
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Palma de Mallorca",
+            112
+          ],
+          [
+            "Bridgetown",
+            83
+          ],
+          [
+            "Las Palmas",
+            73
+          ],
+          [
+            "Santa Cruz de Tenerife",
+            73
+          ],
+          [
+            "Malaga",
+            66
+          ],
+          [
+            "Corfu",
+            52
+          ]
+        ],
+        "ships": [
+          [
+            "Marella Explorer",
+            141
+          ],
+          [
+            "Marella Discovery 2",
+            123
+          ],
+          [
+            "Marella Discovery",
+            93
+          ],
+          [
+            "Marella Explorer 2",
+            92
+          ],
+          [
+            "Marella Voyager",
+            91
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Funchal",
+            150
+          ],
+          [
+            "Arrecife",
+            148
+          ],
+          [
+            "Corfu Town",
+            134
+          ],
+          [
+            "Santa Cruz de La Palma",
+            112
+          ],
+          [
+            "Puerto del Rosario",
+            95
+          ],
+          [
+            "Barcelona",
+            78
+          ],
+          [
+            "Civitavecchia",
+            73
+          ],
+          [
+            "Las Palmas",
+            73
+          ],
+          [
+            "Santa Cruz de Tenerife",
+            73
+          ],
+          [
+            "Kotor",
+            61
+          ]
+        ],
+        "nights_common": [
+          [
+            7,
+            514
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            14,
+            5
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        "nights_shortest": 4,
+        "nights_longest": 16,
+        "lgbtq_sailings": [],
+        "safety": {
+          "sailings": 98,
+          "with_itinerary": 540,
+          "countries": [
+            {
+              "name": "Morocco",
+              "sailings": 59,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Morocco",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Grenada",
+              "sailings": 38,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Grenada",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Saint Vincent and the Grenadines",
+              "sailings": 23,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Saint_Vincent_and_the_Grenadines",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Trinidad and Tobago",
+              "sailings": 19,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Trinidad_and_Tobago",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Tunisia",
+              "sailings": 1,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tunisia",
+              "reviewed": "2026-08-12"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Oceania Cruises",
@@ -127,15 +3165,331 @@
       "members": 1,
       "upcoming_sailings": 1,
       "ships": 1,
-      "last_departure": "2029-04-12"
+      "last_departure": "2029-04-12",
+      "facts": {
+        "regions": [
+          [
+            "Asia",
+            1
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Tokyo",
+            1
+          ]
+        ],
+        "ships": [
+          [
+            "Riviera",
+            1
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Beppu",
+            1
+          ],
+          [
+            "Busan",
+            1
+          ],
+          [
+            "Fukuoka",
+            1
+          ],
+          [
+            "Hiroshima",
+            1
+          ],
+          [
+            "Kagoshima",
+            1
+          ],
+          [
+            "Kochi",
+            1
+          ],
+          [
+            "Nagasaki",
+            1
+          ],
+          [
+            "Osaka",
+            1
+          ],
+          [
+            "Shimizu",
+            1
+          ]
+        ],
+        "nights_common": [
+          [
+            12,
+            1
+          ]
+        ],
+        "nights_shortest": 12,
+        "nights_longest": 12,
+        "lgbtq_sailings": [
+          {
+            "company": "Atlantis Events",
+            "ship": "Oceania Marina",
+            "ship_line": "Oceania Cruises",
+            "departs": "2027-07-06",
+            "returns": "2027-07-15",
+            "from": "Copenhagen"
+          },
+          {
+            "company": "VACAYA",
+            "ship": "Oceania Allura",
+            "ship_line": "Oceania Cruises",
+            "departs": "2027-07-27",
+            "returns": "2027-08-06",
+            "from": "Trieste"
+          }
+        ],
+        "safety": null
+      }
     },
     {
       "name": "Silversea",
       "is_charter_operator": false,
       "members": 1,
-      "upcoming_sailings": 1127,
+      "upcoming_sailings": 1124,
       "ships": 12,
-      "last_departure": "2029-05-16"
+      "last_departure": "2029-05-16",
+      "facts": {
+        "regions": [
+          [
+            "Mediterranean",
+            258
+          ],
+          [
+            "Galápagos",
+            148
+          ],
+          [
+            "Asia",
+            136
+          ],
+          [
+            "Caribbean & Bahamas",
+            117
+          ],
+          [
+            "Northern Europe",
+            111
+          ],
+          [
+            "Antarctica",
+            108
+          ]
+        ],
+        "departure_ports": [
+          [
+            "San Cristobal",
+            148
+          ],
+          [
+            "Piraeus",
+            74
+          ],
+          [
+            "Miami",
+            63
+          ],
+          [
+            "King George Island",
+            61
+          ],
+          [
+            "Tokyo",
+            54
+          ],
+          [
+            "Papeete",
+            51
+          ]
+        ],
+        "ships": [
+          [
+            "Silver Origin",
+            148
+          ],
+          [
+            "Silver Ray",
+            109
+          ],
+          [
+            "Silver Muse",
+            98
+          ],
+          [
+            "Silver Nova",
+            95
+          ],
+          [
+            "Silver Whisper",
+            95
+          ],
+          [
+            "Silver Moon",
+            92
+          ],
+          [
+            "Silver Dawn",
+            91
+          ],
+          [
+            "Silver Shadow",
+            91
+          ],
+          [
+            "Silver Spirit",
+            91
+          ],
+          [
+            "Silver Endeavour",
+            78
+          ],
+          [
+            "Silver Wind",
+            73
+          ],
+          [
+            "Silver Cloud",
+            63
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Antarctic Peninsula",
+            362
+          ],
+          [
+            "Fausto Llerena Breeding Center",
+            187
+          ],
+          [
+            "Kicker Rock",
+            187
+          ],
+          [
+            "Santa Cruz Highlands",
+            187
+          ],
+          [
+            "South Shetland Islands",
+            138
+          ],
+          [
+            "Cerro Brujo",
+            94
+          ],
+          [
+            "Darwin Bay",
+            94
+          ],
+          [
+            "Gardner Bay",
+            94
+          ],
+          [
+            "North Seymour",
+            94
+          ],
+          [
+            "Prince Philips Step's",
+            94
+          ]
+        ],
+        "nights_common": [
+          [
+            7,
+            246
+          ],
+          [
+            14,
+            155
+          ],
+          [
+            10,
+            114
+          ],
+          [
+            12,
+            114
+          ],
+          [
+            9,
+            85
+          ]
+        ],
+        "nights_shortest": 6,
+        "nights_longest": 53,
+        "lgbtq_sailings": [],
+        "safety": {
+          "sailings": 131,
+          "with_itinerary": 1124,
+          "countries": [
+            {
+              "name": "Morocco",
+              "sailings": 39,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Morocco",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Saint Vincent and the Grenadines",
+              "sailings": 38,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Saint_Vincent_and_the_Grenadines",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Malaysia",
+              "sailings": 30,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Malaysia",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Grenada",
+              "sailings": 29,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Grenada",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Egypt",
+              "sailings": 10,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Egypt",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Papua New Guinea",
+              "sailings": 8,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Papua_New_Guinea",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Samoa",
+              "sailings": 4,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Samoa",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Brunei",
+              "sailings": 3,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Brunei",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Tunisia",
+              "sailings": 1,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tunisia",
+              "reviewed": "2026-08-12"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Tryst Cruises",
@@ -143,15 +3497,279 @@
       "members": 1,
       "upcoming_sailings": 2,
       "ships": 2,
-      "last_departure": "2028-02-04"
+      "last_departure": "2028-02-04",
+      "facts": {
+        "regions": [
+          [
+            "Caribbean & Bahamas",
+            2
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Fort Lauderdale",
+            1
+          ],
+          [
+            "Miami",
+            1
+          ]
+        ],
+        "ships": [
+          [
+            "Celebrity Beyond",
+            1
+          ],
+          [
+            "Wonder of the Seas",
+            1
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Samaná",
+            2
+          ],
+          [
+            "Nassau",
+            1
+          ],
+          [
+            "Philipsburg",
+            1
+          ],
+          [
+            "Puerto Plata",
+            1
+          ],
+          [
+            "San Juan",
+            1
+          ]
+        ],
+        "nights_common": [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "nights_shortest": 6,
+        "nights_longest": 7,
+        "lgbtq_sailings": [
+          {
+            "company": "Tryst Cruises",
+            "ship": "Celebrity Beyond",
+            "ship_line": "Celebrity Cruises",
+            "departs": "2027-10-31",
+            "returns": "2027-11-06",
+            "from": "Fort Lauderdale"
+          },
+          {
+            "company": "Tryst Cruises",
+            "ship": "Wonder of the Seas",
+            "ship_line": "Royal Caribbean",
+            "departs": "2028-02-04",
+            "returns": "2028-02-11",
+            "from": "Miami"
+          }
+        ],
+        "safety": null
+      }
     },
     {
       "name": "Cunard",
       "is_charter_operator": false,
       "members": 0,
-      "upcoming_sailings": 607,
+      "upcoming_sailings": 606,
       "ships": 4,
-      "last_departure": "2029-05-11"
+      "last_departure": "2029-05-11",
+      "facts": {
+        "regions": [
+          [
+            "Mediterranean",
+            161
+          ],
+          [
+            "Northern Europe",
+            134
+          ],
+          [
+            "Caribbean & Bahamas",
+            44
+          ],
+          [
+            "Canada & New England",
+            29
+          ],
+          [
+            "Transatlantic",
+            27
+          ],
+          [
+            "Canaries",
+            24
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Southampton",
+            272
+          ],
+          [
+            "New York",
+            77
+          ],
+          [
+            "Civitavecchia",
+            53
+          ],
+          [
+            "Trieste",
+            36
+          ],
+          [
+            "Hamburg",
+            31
+          ],
+          [
+            "Barcelona",
+            30
+          ]
+        ],
+        "ships": [
+          [
+            "Queen Elizabeth",
+            194
+          ],
+          [
+            "Queen Mary 2",
+            189
+          ],
+          [
+            "Queen Anne",
+            135
+          ],
+          [
+            "Queen Victoria",
+            88
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Southampton",
+            95
+          ],
+          [
+            "Zadar",
+            82
+          ],
+          [
+            "Valletta",
+            80
+          ],
+          [
+            "Split",
+            78
+          ],
+          [
+            "Dubrovnik",
+            76
+          ],
+          [
+            "Corfu",
+            73
+          ],
+          [
+            "La Spezia (tours to Florence or Pisa)",
+            67
+          ],
+          [
+            "Sydney",
+            63
+          ],
+          [
+            "Funchal",
+            61
+          ]
+        ],
+        "nights_common": [
+          [
+            7,
+            148
+          ],
+          [
+            14,
+            107
+          ],
+          [
+            21,
+            58
+          ],
+          [
+            12,
+            35
+          ],
+          [
+            16,
+            14
+          ]
+        ],
+        "nights_shortest": 2,
+        "nights_longest": 116,
+        "lgbtq_sailings": [],
+        "safety": {
+          "sailings": 72,
+          "with_itinerary": 555,
+          "countries": [
+            {
+              "name": "Malaysia",
+              "sailings": 31,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Malaysia",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Morocco",
+              "sailings": 17,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Morocco",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Papua New Guinea",
+              "sailings": 15,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Papua_New_Guinea",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Grenada",
+              "sailings": 7,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Grenada",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Jamaica",
+              "sailings": 5,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Jamaica",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Tunisia",
+              "sailings": 3,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tunisia",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Saint Vincent and the Grenadines",
+              "sailings": 3,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Saint_Vincent_and_the_Grenadines",
+              "reviewed": "2026-09-30"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Disney Cruise Line",
@@ -159,7 +3777,184 @@
       "members": 0,
       "upcoming_sailings": 839,
       "ships": 9,
-      "last_departure": "2028-05-13"
+      "last_departure": "2028-05-13",
+      "facts": {
+        "regions": [
+          [
+            "Caribbean & Bahamas",
+            565
+          ],
+          [
+            "Asia",
+            109
+          ],
+          [
+            "Mexico & Pacific Coast",
+            97
+          ],
+          [
+            "Alaska",
+            37
+          ],
+          [
+            "Mediterranean",
+            8
+          ],
+          [
+            "Northern Europe",
+            8
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Port Canaveral",
+            326
+          ],
+          [
+            "Fort Lauderdale",
+            179
+          ],
+          [
+            "Singapore",
+            109
+          ],
+          [
+            "San Diego",
+            96
+          ],
+          [
+            "Galveston",
+            54
+          ],
+          [
+            "Vancouver",
+            39
+          ]
+        ],
+        "ships": [
+          [
+            "Disney Dream",
+            135
+          ],
+          [
+            "Disney Wish",
+            117
+          ],
+          [
+            "Disney Adventure",
+            109
+          ],
+          [
+            "Disney Wonder",
+            106
+          ],
+          [
+            "Disney Destiny",
+            105
+          ],
+          [
+            "Disney Fantasy",
+            102
+          ],
+          [
+            "Disney Magic",
+            83
+          ],
+          [
+            "Disney Treasure",
+            72
+          ],
+          [
+            "Disney Believe",
+            10
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Disney Castaway Cay",
+            425
+          ],
+          [
+            "Nassau",
+            289
+          ],
+          [
+            "Disney Lookout Cay at Lighthouse Point",
+            274
+          ],
+          [
+            "Cozumel",
+            93
+          ],
+          [
+            "Ensenada",
+            92
+          ],
+          [
+            "Progreso",
+            44
+          ],
+          [
+            "St Thomas",
+            39
+          ],
+          [
+            "George Town",
+            38
+          ],
+          [
+            "Tortola",
+            38
+          ],
+          [
+            "Falmouth",
+            37
+          ]
+        ],
+        "nights_common": [
+          [
+            4,
+            289
+          ],
+          [
+            3,
+            203
+          ],
+          [
+            5,
+            159
+          ],
+          [
+            7,
+            156
+          ],
+          [
+            6,
+            18
+          ]
+        ],
+        "nights_shortest": 3,
+        "nights_longest": 14,
+        "lgbtq_sailings": [],
+        "safety": {
+          "sailings": 64,
+          "with_itinerary": 757,
+          "countries": [
+            {
+              "name": "Jamaica",
+              "sailings": 37,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Jamaica",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Malaysia",
+              "sailings": 27,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Malaysia",
+              "reviewed": "2026-08-12"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Diva Destinations",
@@ -167,7 +3962,72 @@
       "members": 0,
       "upcoming_sailings": 1,
       "ships": 1,
-      "last_departure": "2027-07-11"
+      "last_departure": "2027-07-11",
+      "facts": {
+        "regions": [
+          [
+            "Mediterranean",
+            1
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Ravenna",
+            1
+          ]
+        ],
+        "ships": [
+          [
+            "Norwegian Jade",
+            1
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Corfu",
+            1
+          ],
+          [
+            "Dubrovnik",
+            1
+          ],
+          [
+            "Kotor",
+            1
+          ],
+          [
+            "Mykonos",
+            1
+          ],
+          [
+            "Olympia (Katakolon)",
+            1
+          ],
+          [
+            "Santorini",
+            1
+          ]
+        ],
+        "nights_common": [
+          [
+            7,
+            1
+          ]
+        ],
+        "nights_shortest": 7,
+        "nights_longest": 7,
+        "lgbtq_sailings": [
+          {
+            "company": "Diva Destinations",
+            "ship": "Norwegian Jade",
+            "ship_line": "Norwegian Cruise Line",
+            "departs": "2027-07-11",
+            "returns": "2027-07-18",
+            "from": "Ravenna"
+          }
+        ],
+        "safety": null
+      }
     },
     {
       "name": "Fred. Olsen Cruise Lines",
@@ -175,7 +4035,180 @@
       "members": 0,
       "upcoming_sailings": 161,
       "ships": 3,
-      "last_departure": "2028-06-30"
+      "last_departure": "2028-06-30",
+      "facts": {
+        "regions": [
+          [
+            "Northern Europe",
+            83
+          ],
+          [
+            "Mediterranean",
+            58
+          ],
+          [
+            "Canaries",
+            11
+          ],
+          [
+            "Other regions",
+            8
+          ],
+          [
+            "Caribbean & Bahamas",
+            1
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Newcastle upon Tyne",
+            44
+          ],
+          [
+            "Southampton",
+            39
+          ],
+          [
+            "Liverpool",
+            28
+          ],
+          [
+            "Piraeus",
+            13
+          ],
+          [
+            "Rosyth",
+            12
+          ],
+          [
+            "Portsmouth",
+            10
+          ]
+        ],
+        "ships": [
+          [
+            "Balmoral",
+            72
+          ],
+          [
+            "Bolette",
+            52
+          ],
+          [
+            "Borealis",
+            37
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Funchal",
+            23
+          ],
+          [
+            "Skjolden",
+            23
+          ],
+          [
+            "Olden",
+            22
+          ],
+          [
+            "Matosinhos",
+            21
+          ],
+          [
+            "Gibraltar",
+            20
+          ],
+          [
+            "Lisbon",
+            20
+          ],
+          [
+            "Santa Cruz de Tenerife",
+            18
+          ],
+          [
+            "Alesund",
+            17
+          ],
+          [
+            "Cartagena",
+            17
+          ],
+          [
+            "Las Palmas",
+            17
+          ]
+        ],
+        "nights_common": [
+          [
+            9,
+            21
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            7,
+            16
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            5,
+            13
+          ]
+        ],
+        "nights_shortest": 2,
+        "nights_longest": 98,
+        "lgbtq_sailings": [],
+        "safety": {
+          "sailings": 17,
+          "with_itinerary": 161,
+          "countries": [
+            {
+              "name": "Egypt",
+              "sailings": 8,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Egypt",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Grenada",
+              "sailings": 4,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Grenada",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Morocco",
+              "sailings": 4,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Morocco",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Saint Vincent and the Grenadines",
+              "sailings": 3,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Saint_Vincent_and_the_Grenadines",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Jamaica",
+              "sailings": 1,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Jamaica",
+              "reviewed": "2026-09-30"
+            },
+            {
+              "name": "Tunisia",
+              "sailings": 1,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tunisia",
+              "reviewed": "2026-08-12"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Olivia Travel",
@@ -183,7 +4216,356 @@
       "members": 0,
       "upcoming_sailings": 21,
       "ships": 15,
-      "last_departure": "2028-10-07"
+      "last_departure": "2028-10-07",
+      "facts": {
+        "regions": [
+          [
+            "Mediterranean",
+            4
+          ],
+          [
+            "Caribbean & Bahamas",
+            2
+          ],
+          [
+            "Galápagos",
+            2
+          ],
+          [
+            "Northern Europe",
+            2
+          ],
+          [
+            "Other regions",
+            2
+          ],
+          [
+            "Alaska",
+            1
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Amsterdam",
+            2
+          ],
+          [
+            "Barcelona",
+            2
+          ],
+          [
+            "Porto",
+            2
+          ],
+          [
+            "Budapest",
+            1
+          ],
+          [
+            "Copenhagen",
+            1
+          ],
+          [
+            "Fort Lauderdale",
+            1
+          ]
+        ],
+        "ships": [
+          [
+            "Avalon Alegria",
+            2
+          ],
+          [
+            "Avalon Envision",
+            2
+          ],
+          [
+            "Azamara Onward",
+            2
+          ],
+          [
+            "Eurodam",
+            2
+          ],
+          [
+            "National Geographic Islander II",
+            2
+          ],
+          [
+            "Star Legend",
+            2
+          ],
+          [
+            "Avalon Illumination",
+            1
+          ],
+          [
+            "Avalon Tapestry II",
+            1
+          ],
+          [
+            "Azamara Quest",
+            1
+          ],
+          [
+            "Coral Adventurer",
+            1
+          ],
+          [
+            "National Geographic Quest",
+            1
+          ],
+          [
+            "National Geographic Venture",
+            1
+          ],
+          [
+            "Star Breeze",
+            1
+          ],
+          [
+            "Star Pride",
+            1
+          ],
+          [
+            "Star Seeker",
+            1
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Quito",
+            4
+          ],
+          [
+            "Baltra",
+            3
+          ],
+          [
+            "Agios Nikolaos",
+            2
+          ],
+          [
+            "Athens (Piraeus)",
+            2
+          ],
+          [
+            "Basel",
+            2
+          ],
+          [
+            "Breisach",
+            2
+          ],
+          [
+            "Cologne",
+            2
+          ],
+          [
+            "Española",
+            2
+          ],
+          [
+            "Floreana",
+            2
+          ],
+          [
+            "Fort Lauderdale",
+            2
+          ]
+        ],
+        "nights_common": [
+          [
+            7,
+            16
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            8,
+            1
+          ]
+        ],
+        "nights_shortest": 7,
+        "nights_longest": 10,
+        "lgbtq_sailings": [
+          {
+            "company": "Olivia Travel",
+            "ship": "Eurodam",
+            "ship_line": "Holland America Line",
+            "departs": "2027-02-13",
+            "returns": "2027-02-20",
+            "from": "Fort Lauderdale"
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Star Seeker",
+            "ship_line": "Windstar Cruises",
+            "departs": "2027-03-31",
+            "returns": "2027-04-10",
+            "from": ""
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Avalon Illumination",
+            "ship_line": "Avalon Waterways",
+            "departs": "2027-04-05",
+            "returns": "2027-04-12",
+            "from": "Budapest"
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Avalon Envision",
+            "ship_line": "Avalon Waterways",
+            "departs": "2027-04-13",
+            "returns": "2027-04-20",
+            "from": "Amsterdam"
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Avalon Alegria",
+            "ship_line": "Avalon Waterways",
+            "departs": "2027-05-12",
+            "returns": "2027-05-19",
+            "from": "Porto"
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "National Geographic Quest",
+            "ship_line": "Lindblad Expeditions",
+            "departs": "2027-05-29",
+            "returns": "2027-06-05",
+            "from": ""
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Star Legend",
+            "ship_line": "Windstar Cruises",
+            "departs": "2027-06-08",
+            "returns": "2027-06-16",
+            "from": "Barcelona"
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Avalon Tapestry II",
+            "ship_line": "Avalon Waterways",
+            "departs": "2027-06-29",
+            "returns": "2027-07-06",
+            "from": "Paris"
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Azamara Quest",
+            "ship_line": "Azamara",
+            "departs": "2027-07-12",
+            "returns": "2027-07-19",
+            "from": "Copenhagen"
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Azamara Onward",
+            "ship_line": "Azamara",
+            "departs": "2027-10-02",
+            "returns": "2027-10-09",
+            "from": "Piraeus"
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "National Geographic Islander II",
+            "ship_line": "Lindblad Expeditions",
+            "departs": "2027-11-26",
+            "returns": "2027-12-05",
+            "from": ""
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Coral Adventurer",
+            "ship_line": "Coral Expeditions",
+            "departs": "2027-12-30",
+            "returns": "2028-01-09",
+            "from": "Wellington"
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Eurodam",
+            "ship_line": "Holland America Line",
+            "departs": "2028-01-29",
+            "returns": "2028-02-05",
+            "from": ""
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Star Legend",
+            "ship_line": "Windstar Cruises",
+            "departs": "2028-03-21",
+            "returns": "2028-03-28",
+            "from": "Barcelona"
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "National Geographic Venture",
+            "ship_line": "Lindblad Expeditions",
+            "departs": "2028-03-29",
+            "returns": "2028-04-05",
+            "from": ""
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Avalon Envision",
+            "ship_line": "Avalon Waterways",
+            "departs": "2028-04-18",
+            "returns": "2028-04-25",
+            "from": "Amsterdam"
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Avalon Alegria",
+            "ship_line": "Avalon Waterways",
+            "departs": "2028-05-24",
+            "returns": "2028-05-31",
+            "from": "Porto"
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Star Pride",
+            "ship_line": "Windstar Cruises",
+            "departs": "2028-08-17",
+            "returns": "2028-08-24",
+            "from": "Reykjavik"
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "National Geographic Islander II",
+            "ship_line": "Lindblad Expeditions",
+            "departs": "2028-09-15",
+            "returns": "2028-09-24",
+            "from": ""
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Star Breeze",
+            "ship_line": "Windstar Cruises",
+            "departs": "2028-09-28",
+            "returns": "2028-10-05",
+            "from": ""
+          },
+          {
+            "company": "Olivia Travel",
+            "ship": "Azamara Onward",
+            "ship_line": "Azamara",
+            "departs": "2028-10-07",
+            "returns": "2028-10-14",
+            "from": ""
+          }
+        ],
+        "safety": null
+      }
     },
     {
       "name": "VACAYA",
@@ -191,7 +4573,231 @@
       "members": 0,
       "upcoming_sailings": 8,
       "ships": 7,
-      "last_departure": "2028-12-16"
+      "last_departure": "2028-12-16",
+      "facts": {
+        "regions": [
+          [
+            "Other regions",
+            3
+          ],
+          [
+            "Antarctica",
+            1
+          ],
+          [
+            "Caribbean & Bahamas",
+            1
+          ],
+          [
+            "Mediterranean",
+            1
+          ],
+          [
+            "Northern Europe",
+            1
+          ],
+          [
+            "South Pacific",
+            1
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Budapest",
+            1
+          ],
+          [
+            "Fort Lauderdale",
+            1
+          ],
+          [
+            "Longyearbyen",
+            1
+          ],
+          [
+            "Nosy Be",
+            1
+          ],
+          [
+            "Papeete",
+            1
+          ],
+          [
+            "Trieste",
+            1
+          ]
+        ],
+        "ships": [
+          [
+            "Transcend Evolve",
+            2
+          ],
+          [
+            "Celebrity Beyond",
+            1
+          ],
+          [
+            "Le Commandant Charcot",
+            1
+          ],
+          [
+            "Le Dumont d'Urville",
+            1
+          ],
+          [
+            "Le Lyrial",
+            1
+          ],
+          [
+            "Oceania Allura",
+            1
+          ],
+          [
+            "Paul Gauguin",
+            1
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Antarctic Peninsula",
+            5
+          ],
+          [
+            "Bora Bora",
+            2
+          ],
+          [
+            "Bratislava",
+            2
+          ],
+          [
+            "Geographic North Pole",
+            2
+          ],
+          [
+            "Moorea",
+            2
+          ],
+          [
+            "Aitutaki",
+            1
+          ],
+          [
+            "Assumption Island",
+            1
+          ],
+          [
+            "Budapest",
+            1
+          ],
+          [
+            "Catania",
+            1
+          ],
+          [
+            "Corfu",
+            1
+          ]
+        ],
+        "nights_common": [
+          [
+            7,
+            3
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        "nights_shortest": 7,
+        "nights_longest": 12,
+        "lgbtq_sailings": [
+          {
+            "company": "VACAYA",
+            "ship": "Le Dumont d'Urville",
+            "ship_line": "PONANT Explorations",
+            "departs": "2026-12-28",
+            "returns": "2027-01-07",
+            "from": "Nosy Be"
+          },
+          {
+            "company": "VACAYA",
+            "ship": "Celebrity Beyond",
+            "ship_line": "Celebrity Cruises",
+            "departs": "2027-02-14",
+            "returns": "2027-02-21",
+            "from": "Fort Lauderdale"
+          },
+          {
+            "company": "VACAYA",
+            "ship": "Transcend Evolve",
+            "ship_line": "Transcend Cruises",
+            "departs": "2027-06-06",
+            "returns": "2027-06-13",
+            "from": "Vienna"
+          },
+          {
+            "company": "VACAYA",
+            "ship": "Oceania Allura",
+            "ship_line": "Oceania Cruises",
+            "departs": "2027-07-27",
+            "returns": "2027-08-06",
+            "from": "Trieste"
+          },
+          {
+            "company": "VACAYA",
+            "ship": "Le Lyrial",
+            "ship_line": "PONANT Explorations",
+            "departs": "2027-11-17",
+            "returns": "2027-11-27",
+            "from": "Ushuaia"
+          },
+          {
+            "company": "VACAYA",
+            "ship": "Transcend Evolve",
+            "ship_line": "Transcend Cruises",
+            "departs": "2027-12-09",
+            "returns": "2027-12-16",
+            "from": "Budapest"
+          },
+          {
+            "company": "VACAYA",
+            "ship": "Le Commandant Charcot",
+            "ship_line": "PONANT Explorations",
+            "departs": "2028-08-05",
+            "returns": "2028-08-17",
+            "from": "Longyearbyen"
+          },
+          {
+            "company": "VACAYA",
+            "ship": "Paul Gauguin",
+            "ship_line": "Paul Gauguin Cruises",
+            "departs": "2028-12-16",
+            "returns": "2028-12-27",
+            "from": "Papeete"
+          }
+        ],
+        "safety": {
+          "sailings": 1,
+          "with_itinerary": 6,
+          "countries": [
+            {
+              "name": "Tunisia",
+              "sailings": 1,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tunisia",
+              "reviewed": "2026-08-12"
+            }
+          ]
+        }
+      }
     },
     {
       "name": "Viking River Cruises",
@@ -199,7 +4805,67 @@
       "members": 0,
       "upcoming_sailings": 70,
       "ships": 1,
-      "last_departure": "2028-11-12"
+      "last_departure": "2028-11-12",
+      "facts": {
+        "regions": [
+          [
+            "Other regions",
+            70
+          ]
+        ],
+        "departure_ports": [
+          [
+            "Avignon",
+            36
+          ],
+          [
+            "Lyon",
+            34
+          ]
+        ],
+        "ships": [
+          [
+            "Viking Heimdal",
+            70
+          ]
+        ],
+        "ports_of_call": [
+          [
+            "Lyon",
+            108
+          ],
+          [
+            "Arles",
+            70
+          ],
+          [
+            "Tournon",
+            70
+          ],
+          [
+            "Vienne",
+            70
+          ],
+          [
+            "Viviers",
+            70
+          ],
+          [
+            "Avignon",
+            68
+          ]
+        ],
+        "nights_common": [
+          [
+            7,
+            70
+          ]
+        ],
+        "nights_shortest": 7,
+        "nights_longest": 7,
+        "lgbtq_sailings": [],
+        "safety": null
+      }
     }
   ]
 }
