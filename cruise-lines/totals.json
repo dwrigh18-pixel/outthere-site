@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "cruise_lines": [
     {
       "name": "Virgin Voyages",
       "is_charter_operator": false,
-      "members": 25,
-      "upcoming_sailings": 443,
+      "members": 26,
+      "upcoming_sailings": 442,
       "ships": 4,
       "last_departure": "2029-04-14",
       "facts": {
         "regions": [
           [
             "Caribbean & Bahamas",
-            278
+            277
           ],
           [
             "Mediterranean",
@@ -38,7 +38,7 @@
         "departure_ports": [
           [
             "Miami",
-            220
+            219
           ],
           [
             "San Juan",
@@ -76,17 +76,17 @@
           ],
           [
             "Brilliant Lady",
-            100
+            99
           ]
         ],
         "ports_of_call": [
           [
             "The Beach Club at Bimini",
-            211
+            210
           ],
           [
             "Philipsburg",
-            75
+            74
           ],
           [
             "Grand Turk",
@@ -181,7 +181,7 @@
         ],
         "safety": {
           "sailings": 32,
-          "with_itinerary": 443,
+          "with_itinerary": 442,
           "countries": [
             {
               "name": "Jamaica",
@@ -215,14 +215,14 @@
       "name": "Norwegian Cruise Line",
       "is_charter_operator": false,
       "members": 23,
-      "upcoming_sailings": 2369,
+      "upcoming_sailings": 2362,
       "ships": 21,
       "last_departure": "2029-04-27",
       "facts": {
         "regions": [
           [
             "Caribbean & Bahamas",
-            1175
+            1172
           ],
           [
             "Mediterranean",
@@ -242,17 +242,17 @@
           ],
           [
             "Other regions",
-            89
+            88
           ]
         ],
         "departure_ports": [
           [
             "Miami",
-            514
+            513
           ],
           [
             "Port Canaveral",
-            279
+            278
           ],
           [
             "Honolulu",
@@ -264,11 +264,11 @@
           ],
           [
             "New York",
-            134
+            133
           ],
           [
             "Philadelphia",
-            100
+            99
           ]
         ],
         "ships": [
@@ -290,7 +290,7 @@
           ],
           [
             "Norwegian Escape",
-            131
+            130
           ],
           [
             "Norwegian Luna",
@@ -318,7 +318,7 @@
           ],
           [
             "Norwegian Jade",
-            110
+            109
           ],
           [
             "Norwegian Aura",
@@ -334,15 +334,15 @@
           ],
           [
             "Norwegian Bliss",
-            100
+            99
           ],
           [
             "Norwegian Pearl",
-            98
+            97
           ],
           [
             "Norwegian Spirit",
-            97
+            95
           ],
           [
             "Norwegian Star",
@@ -350,33 +350,33 @@
           ],
           [
             "Norwegian Jewel",
-            63
+            62
           ]
         ],
         "ports_of_call": [
           [
             "Great Stirrup Cay",
-            807
+            805
           ],
           [
             "Cozumel",
-            359
+            358
           ],
           [
             "Nassau",
-            334
+            333
           ],
           [
             "Puerto Plata",
-            307
+            306
           ],
           [
             "Tortola",
-            293
+            292
           ],
           [
             "St. Thomas",
-            277
+            276
           ],
           [
             "Harvest Caye",
@@ -410,11 +410,11 @@
           ],
           [
             11,
-            148
+            147
           ],
           [
             5,
-            140
+            137
           ]
         ],
         "nights_shortest": 1,
@@ -430,8 +430,8 @@
           }
         ],
         "safety": {
-          "sailings": 203,
-          "with_itinerary": 2366,
+          "sailings": 202,
+          "with_itinerary": 2359,
           "countries": [
             {
               "name": "Jamaica",
@@ -446,15 +446,15 @@
               "reviewed": "2026-09-30"
             },
             {
-              "name": "Brunei",
-              "sailings": 15,
-              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Brunei",
-              "reviewed": "2026-08-12"
-            },
-            {
               "name": "Malaysia",
               "sailings": 15,
               "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Malaysia",
+              "reviewed": "2026-08-12"
+            },
+            {
+              "name": "Brunei",
+              "sailings": 14,
+              "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Brunei",
               "reviewed": "2026-08-12"
             },
             {
@@ -489,14 +489,14 @@
       "name": "Carnival Cruise Line",
       "is_charter_operator": false,
       "members": 19,
-      "upcoming_sailings": 3621,
+      "upcoming_sailings": 3619,
       "ships": 31,
       "last_departure": "2029-06-30",
       "facts": {
         "regions": [
           [
             "Caribbean & Bahamas",
-            2854
+            2852
           ],
           [
             "Mexico & Pacific Coast",
@@ -526,11 +526,11 @@
           ],
           [
             "Port Canaveral",
-            686
+            685
           ],
           [
             "Galveston",
-            491
+            490
           ],
           [
             "Long Beach",
@@ -588,7 +588,7 @@
           ],
           [
             "Carnival Freedom",
-            129
+            128
           ],
           [
             "Carnival Panorama",
@@ -608,7 +608,7 @@
           ],
           [
             "Carnival Breeze",
-            119
+            118
           ],
           [
             "Carnival Vista",
@@ -630,15 +630,15 @@
         "ports_of_call": [
           [
             "Celebration Key™",
-            1615
+            1614
           ],
           [
             "RelaxAway",
-            967
+            966
           ],
           [
             "Cozumel",
-            936
+            935
           ],
           [
             "Nassau",
@@ -672,7 +672,7 @@
         "nights_common": [
           [
             4,
-            782
+            780
           ],
           [
             7,
@@ -696,7 +696,7 @@
         "lgbtq_sailings": [],
         "safety": {
           "sailings": 218,
-          "with_itinerary": 3621,
+          "with_itinerary": 3619,
           "countries": [
             {
               "name": "Jamaica",
@@ -741,27 +741,27 @@
     {
       "name": "MSC Cruises",
       "is_charter_operator": false,
-      "members": 17,
-      "upcoming_sailings": 3711,
+      "members": 18,
+      "upcoming_sailings": 3705,
       "ships": 25,
       "last_departure": "2029-01-07",
       "facts": {
         "regions": [
           [
             "Mediterranean",
-            2041
+            2039
           ],
           [
             "Caribbean & Bahamas",
-            858
+            856
           ],
           [
             "Northern Europe",
-            387
+            386
           ],
           [
             "South America",
-            184
+            183
           ],
           [
             "Canaries",
@@ -775,7 +775,7 @@
         "departure_ports": [
           [
             "Miami",
-            348
+            346
           ],
           [
             "Marseille",
@@ -817,7 +817,7 @@
           ],
           [
             "MSC Virtuosa",
-            216
+            215
           ],
           [
             "MSC World Europa",
@@ -825,7 +825,7 @@
           ],
           [
             "MSC Euribia",
-            195
+            194
           ],
           [
             "MSC Sinfonia",
@@ -841,7 +841,7 @@
           ],
           [
             "MSC Preziosa",
-            159
+            158
           ],
           [
             "MSC Opera",
@@ -883,15 +883,15 @@
         "ports_of_call": [
           [
             "Marseille",
-            1107
+            1106
           ],
           [
             "Barcelona",
-            1003
+            1002
           ],
           [
             "Genoa",
-            961
+            960
           ],
           [
             "Ocean Cay Msc Marine Reserve",
@@ -903,7 +903,7 @@
           ],
           [
             "Naples",
-            629
+            628
           ],
           [
             "Palermo",
@@ -925,7 +925,7 @@
         "nights_common": [
           [
             7,
-            2399
+            2395
           ],
           [
             14,
@@ -937,7 +937,7 @@
           ],
           [
             10,
-            160
+            159
           ],
           [
             3,
@@ -948,12 +948,12 @@
         "nights_longest": 132,
         "lgbtq_sailings": [],
         "safety": {
-          "sailings": 510,
-          "with_itinerary": 3694,
+          "sailings": 507,
+          "with_itinerary": 3688,
           "countries": [
             {
               "name": "Tunisia",
-              "sailings": 271,
+              "sailings": 270,
               "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Tunisia",
               "reviewed": "2026-08-12"
             },
@@ -971,7 +971,7 @@
             },
             {
               "name": "Jamaica",
-              "sailings": 55,
+              "sailings": 53,
               "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Jamaica",
               "reviewed": "2026-09-30"
             },
@@ -1186,14 +1186,14 @@
       "name": "Royal Caribbean",
       "is_charter_operator": false,
       "members": 15,
-      "upcoming_sailings": 3227,
+      "upcoming_sailings": 3226,
       "ships": 31,
       "last_departure": "2029-04-30",
       "facts": {
         "regions": [
           [
             "Caribbean & Bahamas",
-            1904
+            1903
           ],
           [
             "Mediterranean",
@@ -1219,7 +1219,7 @@
         "departure_ports": [
           [
             "Port Canaveral",
-            430
+            429
           ],
           [
             "Fort Lauderdale",
@@ -1284,11 +1284,11 @@
             107
           ],
           [
-            "Harmony of the Seas",
-            106
+            "Enchantment of the Seas",
+            105
           ],
           [
-            "Enchantment of the Seas",
+            "Harmony of the Seas",
             105
           ],
           [
@@ -1327,7 +1327,7 @@
         "ports_of_call": [
           [
             "Perfect Day CocoCay",
-            929
+            928
           ],
           [
             "Cozumel",
@@ -1335,7 +1335,7 @@
           ],
           [
             "Nassau",
-            616
+            615
           ],
           [
             "Puerto Costa Maya",
@@ -1373,7 +1373,7 @@
           ],
           [
             4,
-            471
+            470
           ],
           [
             5,
@@ -1410,7 +1410,7 @@
         ],
         "safety": {
           "sailings": 254,
-          "with_itinerary": 3227,
+          "with_itinerary": 3226,
           "countries": [
             {
               "name": "Jamaica",
@@ -1456,7 +1456,7 @@
       "name": "Princess Cruises",
       "is_charter_operator": false,
       "members": 12,
-      "upcoming_sailings": 2220,
+      "upcoming_sailings": 2219,
       "ships": 17,
       "last_departure": "2029-08-21",
       "facts": {
@@ -1483,7 +1483,7 @@
           ],
           [
             "Australia & New Zealand",
-            182
+            181
           ]
         ],
         "departure_ports": [
@@ -1535,7 +1535,7 @@
           ],
           [
             "Grand Princess",
-            150
+            149
           ],
           [
             "Caribbean Princess",
@@ -1651,7 +1651,7 @@
         "lgbtq_sailings": [],
         "safety": {
           "sailings": 186,
-          "with_itinerary": 2220,
+          "with_itinerary": 2219,
           "countries": [
             {
               "name": "Grenada",
@@ -2784,20 +2784,20 @@
       "name": "Margaritaville at Sea",
       "is_charter_operator": false,
       "members": 2,
-      "upcoming_sailings": 322,
+      "upcoming_sailings": 321,
       "ships": 3,
       "last_departure": "2028-10-29",
       "facts": {
         "regions": [
           [
             "Caribbean & Bahamas",
-            322
+            321
           ]
         ],
         "departure_ports": [
           [
             "Tampa",
-            121
+            120
           ],
           [
             "Palm Beach",
@@ -2815,7 +2815,7 @@
         "ships": [
           [
             "Margaritaville at Sea Islander",
-            121
+            120
           ],
           [
             "Margaritaville at Sea Paradise",
@@ -2829,7 +2829,7 @@
         "ports_of_call": [
           [
             "Cozumel",
-            146
+            145
           ],
           [
             "Key West",
@@ -2875,7 +2875,7 @@
           ],
           [
             4,
-            78
+            77
           ],
           [
             5,
@@ -2895,7 +2895,7 @@
         "lgbtq_sailings": [],
         "safety": {
           "sailings": 41,
-          "with_itinerary": 322,
+          "with_itinerary": 321,
           "countries": [
             {
               "name": "Jamaica",
@@ -2905,6 +2905,35 @@
             }
           ]
         }
+      }
+    },
+    {
+      "name": "Explora Journeys",
+      "is_charter_operator": false,
+      "members": 1,
+      "upcoming_sailings": 1,
+      "ships": 1,
+      "last_departure": "2027-04-23",
+      "facts": {
+        "regions": [],
+        "departure_ports": [
+          [
+            "Barcelona",
+            1
+          ]
+        ],
+        "ships": [
+          [
+            "Explora 1",
+            1
+          ]
+        ],
+        "ports_of_call": [],
+        "nights_common": [],
+        "nights_shortest": null,
+        "nights_longest": null,
+        "lgbtq_sailings": [],
+        "safety": null
       }
     },
     {
@@ -3775,14 +3804,14 @@
       "name": "Disney Cruise Line",
       "is_charter_operator": false,
       "members": 0,
-      "upcoming_sailings": 834,
+      "upcoming_sailings": 832,
       "ships": 9,
       "last_departure": "2028-05-13",
       "facts": {
         "regions": [
           [
             "Caribbean & Bahamas",
-            562
+            560
           ],
           [
             "Asia",
@@ -3808,11 +3837,11 @@
         "departure_ports": [
           [
             "Port Canaveral",
-            325
+            324
           ],
           [
             "Fort Lauderdale",
-            178
+            177
           ],
           [
             "Singapore",
@@ -3845,16 +3874,16 @@
             108
           ],
           [
-            "Disney Destiny",
-            105
-          ],
-          [
             "Disney Wonder",
             105
           ],
           [
+            "Disney Destiny",
+            104
+          ],
+          [
             "Disney Fantasy",
-            102
+            101
           ],
           [
             "Disney Magic",
@@ -3872,7 +3901,7 @@
         "ports_of_call": [
           [
             "Disney Castaway Cay",
-            424
+            422
           ],
           [
             "Nassau",
@@ -3880,11 +3909,11 @@
           ],
           [
             "Disney Lookout Cay at Lighthouse Point",
-            273
+            272
           ],
           [
             "Cozumel",
-            92
+            91
           ],
           [
             "Ensenada",
@@ -3914,7 +3943,7 @@
         "nights_common": [
           [
             4,
-            287
+            286
           ],
           [
             3,
@@ -3922,7 +3951,7 @@
           ],
           [
             5,
-            158
+            157
           ],
           [
             7,
@@ -3938,7 +3967,7 @@
         "lgbtq_sailings": [],
         "safety": {
           "sailings": 64,
-          "with_itinerary": 753,
+          "with_itinerary": 751,
           "countries": [
             {
               "name": "Jamaica",
